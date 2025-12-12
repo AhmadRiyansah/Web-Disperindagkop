@@ -1,0 +1,482 @@
+/* ===== KONTAK PAGE STYLES ===== */
+.kontak-page {
+    padding-top: 80px;
+    background: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.kontak-simple {
+    padding: 100px 0 60px 0;
+    min-height: calc(100vh - 200px);
+}
+
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Main Content Styles */
+.main-content {
+    background: white;
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e0e0e0;
+}
+
+.content-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.content-header h1 {
+    color: #2c3e50;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.content-header p {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Form Styles */
+.form-kontak-simple {
+    max-width: 100%;
+}
+
+.form-group {
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    display: block;
+    color: #000000;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #fafafa;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2c5aa0;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(44, 90, 160, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* File Upload Styles */
+.file-upload {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.file-upload input[type="file"] {
+    display: none;
+}
+
+.file-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: #2c5aa0;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.file-label:hover {
+    background: #145dd2a4;
+    transform: translateY(-1px);
+}
+
+.file-name {
+    font-size: 0.9rem;
+    color: #000000;
+    flex: 1;
+}
+
+/* Captcha Styles */
+.captcha-group label {
+    margin-bottom: 12px;
+}
+
+.captcha-container {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.captcha-image {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #2c3e50;
+    border-radius: 6px;
+    min-width: 140px;
+    border: 1px solid #34495e;
+}
+
+.captcha-text {
+    font-family: 'Courier New', monospace;
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #ecf0f1;
+    user-select: none;
+}
+
+.btn-refresh-captcha {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: #ecf0f1;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-refresh-captcha:hover {
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.captcha-input {
+    flex: 1;
+}
+
+.captcha-input input {
+    margin-bottom: 8px;
+}
+
+.captcha-help {
+    font-size: 0.85rem;
+}
+
+.captcha-help a {
+    color: #6c757d;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.3s ease;
+}
+
+.captcha-help a:hover {
+    color: #2c5aa0;
+    text-decoration: none;
+}
+
+/* Submit Button */
+.btn-kirim {
+    width: 100%;
+    background: #2c5aa0;
+    color: white;
+    border: none;
+    padding: 16px 25px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn-kirim:hover {
+    background: #1e3d6f;
+    transform: translateY(-2px);
+}
+
+/* Sidebar Styles */
+.sidebar {
+    position: sticky;
+    top: 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.sidebar-widget {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.sidebar-widget:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.widget-header {
+    background: #2c5aa0;
+    color: white;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.widget-header i {
+    font-size: 1.2rem;
+}
+
+.widget-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.widget-content {
+    padding: 0;
+}
+
+/* Info Kontak Widget */
+.info-kontak-widget .widget-content {
+    padding: 25px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-icon {
+    width: 44px;
+    height: 44px;
+    background: #2c5aa0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.info-detail {
+    flex: 1;
+}
+
+.info-detail h4 {
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.info-detail p {
+    color: #5a6c7d;
+    margin: 0;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+
+/* Map Widget - Updated for Google Maps */
+.map-widget .widget-content {
+    padding: 0;
+}
+
+.map-container {
+    height: 250px; /* Increased height for better map view */
+    background: #f8f9fa;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0; /* Remove border radius for iframe */
+}
+
+/* Google Maps Iframe Styling */
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* Remove placeholder styles since we're using actual map */
+.map-placeholder {
+    display: none; /* Hide placeholder when using real map */
+}
+
+.map-actions {
+    padding: 18px 25px;
+    background: white;
+    border-top: 1px solid #e9ecef;
+}
+
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .content-wrapper {
+        grid-template-columns: 1fr 350px;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .content-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .sidebar {
+        position: relative;
+        top: 0;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .kontak-simple {
+        padding: 80px 0 40px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 30px 25px;
+    }
+    
+    .content-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .sidebar {
+        grid-template-columns: 1fr;
+    }
+    
+    .captcha-container {
+        flex-direction: column;
+    }
+    
+    .captcha-image {
+        justify-content: space-between;
+        min-width: auto;
+    }
+    
+    .footer-top {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .footer-right {
+        text-align: left;
+    }
+    
+    .footer-social {
+        justify-content: flex-start;
+    }
+    
+    .footer-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .kontak-simple {
+        padding: 70px 0 30px 0;
+    }
+    
+    .main-content {
+        padding: 25px 20px;
+    }
+    
+    .content-header h1 {
+        font-size: 1.6rem;
+    }
+    
+    .widget-content {
+        padding: 20px !important;
+    }
+    
+    .form-group input,
+    .form-group textarea {
+        padding: 12px 14px;
+    }
+    
+    .file-upload {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    
+    .file-label {
+        justify-content: center;
+    }
+    
+    .file-name {
+        text-align: center;
+    }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.main-content,
+.sidebar-widget {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.info-kontak-widget { animation-delay: 0.1s; }
+.operational-widget { animation-delay: 0.2s; }
+.map-widget { animation-delay: 0.3s; }

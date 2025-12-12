@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metrologi UPTD | Disperindagkop Kota Lhokseumawe</title>
+
+  <!-- ===== GOOGLE FONTS ===== -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="pelayanan.css">
+</head>
+
+<body class="metrologi-uptd-page">
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar text-white d-flex align-items-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>DISPERINDAGKOP | Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</span>
+      <div>
+        <a href="mailto:disperindagkop@lhokseumawekota.go.id" class="text-white me-3">
+          <i class="fa-solid fa-envelope me-1"></i> disperindagkop@lhokseumawekota.go.id</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../img/logo.png" alt="Logo" height="56">
+        <div class="brand-text ms-2">
+          <div class="brand-name">DISPERINDAGKOP</div>
+          <div class="brand-fullname">Dinas Perdagangan Perindustrian Koperasi</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Beranda</a></li>
+
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Profil</a>
+            <ul class="dropdown-menu">
+              <li><a href="../profil/profil-visimisi.html">Visi dan Misi</a></li>
+              <li><a href="../profil/profil-tentangkami.html">Tentang Kami</a></li>
+              <li><a href="../profil/profil-struktur.html">Struktur Organisasi</a></li>
+              <li><a href="../profil/profil-tupoksi.html">Tupoksi</a></li>
+            </ul>
+          </li>
+
+          <!-- DROPDOWN PELAYANAN YANG BARU -->
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Pelayanan</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="perindustrian.html">Perindustrian</a></li>
+              <li><a class="dropdown-item" href="perdagangan.html">Perdagangan</a></li>
+              <li><a class="dropdown-item" href="koperasi-ukm.html">Koperasi & UKM</a></li>
+              <li><a class="dropdown-item" href="metrologi-uptd.html">Metrologi UPTD</a></li>
+              <li><a class="dropdown-item" href="pasar-uptd.html">Pasar UPTD</a></li>
+            </ul>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="../pengumuman.html#pengumuman">Pengumuman</a></li>
+          <li class="nav-item"><a class="nav-link" href="../berita.html#berita">Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="../kontak.php">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header Halaman -->
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title">Pelayanan</h1>
+      <p class="page-subtitle">Layanan tera ulang dan kalibrasi alat ukur oleh UPTD Metrologi</p>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <section class="metrologi-uptd">
+    <div class="container">
+      <div class="content-wrapper">
+        <div class="row">
+          <!-- ===== SIDEBAR ===== -->
+          <div class="col-lg-3 sidebar">
+            <div class="sidebar-sticky">
+              <h5 class="sidebar-title">LAYANAN METROLOGI UPTD</h5>
+
+              <div class="sidebar-content">
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN ONLINE</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#tera-pasar" class="sidebar-link">
+                        <i class="fas fa-weight-hanging me-2"></i>
+                        <span class="menu-text">Tera Ulang di Pasar-Pasar</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#tera-nozzle" class="sidebar-link">
+                        <i class="fas fa-gas-pump me-2"></i>
+                        <span class="menu-text">Tera Ulang Nozzle SPBU</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#tera-tanki-mobil" class="sidebar-link">
+                        <i class="fas fa-truck-moving me-2"></i>
+                        <span class="menu-text">Tera Ulang Tanki Mobil</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="sidebar-divider"></div>
+
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN INFORMASI</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#tera-jembatan" class="sidebar-link">
+                        <i class="fas fa-bridge me-2"></i>
+                        <span class="menu-text">Tera Ulang Timbangan dengan Jembatan</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#tera-arun" class="sidebar-link">
+                        <i class="fas fa-industry me-2"></i>
+                        <span class="menu-text">Tera Ulang Tangki PT Arun</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== MAIN CONTENT AREA ===== -->
+          <div class="col-lg-9 main-content">
+            <div class="content-card">
+              <!-- Default Content -->
+              <div id="default-content" class="content-section active">
+                <div class="welcome-simple text-center">
+                  <div class="welcome-icon-simple">
+                    <i class="fas fa-balance-scale"></i>
+                  </div>
+                  <h2>Layanan Metrologi UPTD</h2>
+                  <p class="lead">Selamat datang di layanan tera ulang dan kalibrasi alat ukur UPTD Metrologi</p>
+                  <div class="welcome-hint">
+                    <i class="fas fa-arrow-left me-2"></i>
+                    <small class="text-muted">Pilih menu di sebelah kiri untuk memulai</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== LAYANAN ONLINE - FORM ===== -->
+
+              <!-- Tera Ulang Pasar Form -->
+              <div id="tera-pasar" class="content-section">
+                <h2><i class="fas fa-weight-hanging me-2"></i>Form Tera Ulang di Pasar-Pasar</h2>
+                <p class="lead">Pengajuan tera ulang alat ukur dan timbangan di pasar tradisional Kota Lhokseumawe</p>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Tera Ulang Pasar">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Pemohon <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_pemohon" required>
+                      <div class="form-text">Masukkan nama lengkap pemohon</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Pasar <span class="text-danger">*</span></label>
+                      <select class="form-select" name="nama_pasar" required>
+                        <option value="">Pilih Pasar</option>
+                        <option value="Pasar Sentral Lhokseumawe">Pasar Sentral Lhokseumawe</option>
+                        <option value="Pasar Muara Dua">Pasar Muara Dua</option>
+                        <option value="Pasar Blang Pase">Pasar Blang Pase</option>
+                        <option value="Pasar Bintang Hu">Pasar Bintang Hu</option>
+                        <option value="Pasar Ulee Kareng">Pasar Ulee Kareng</option>
+                      </select>
+                      <div class="form-text">Pilih pasar tempat usaha</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Alamat Kios/Los <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="alamat_kios" rows="2" required></textarea>
+                    <div class="form-text">Masukkan alamat lengkap kios/los di pasar</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Jenis Alat Ukur yang Akan Ditera <span
+                        class="text-danger">*</span></label>
+                    <select class="form-select" name="jenis_alat_ukur" required>
+                      <option value="">Pilih Jenis Alat Ukur</option>
+                      <option value="Timbangan Duduk">Timbangan Duduk</option>
+                      <option value="Timbangan Gantung">Timbangan Gantung</option>
+                      <option value="Timbangan Badan">Timbangan Badan</option>
+                      <option value="Anak Timbangan">Anak Timbangan</option>
+                      <option value="Takaran">Takaran</option>
+                      <option value="Literan">Literan</option>
+                    </select>
+                    <div class="form-text">Pilih jenis alat ukur yang akan ditera</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jumlah Alat yang Akan Ditera <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="jumlah_alat" min="1" required>
+                      <div class="form-text">Masukkan jumlah alat yang akan ditera</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Kapasitas Alat Ukur</label>
+                      <input type="text" class="form-control" name="kapasitas_alat"
+                        placeholder="Contoh: 50 kg, 10 liter">
+                      <div class="form-text">Opsional - Kapasitas alat ukur</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Tanggal Pengajuan <span class="text-danger">*</span></label>
+                    <input type="date" class="form-control" name="tanggal_pengajuan" required>
+                    <div class="form-text">Pilih tanggal pengajuan tera ulang</div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Tera Ulang</button>
+                </form>
+              </div>
+
+              <!-- Tera Ulang Nozzle SPBU Form -->
+              <div id="tera-nozzle" class="content-section">
+                <h2><i class="fas fa-gas-pump me-2"></i>Form Tera Ulang Nozzle SPBU</h2>
+                <p class="lead">Pengajuan tera ulang nozzle dispenser di Stasiun Pengisian Bahan Bakar Umum</p>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Tera Ulang Nozzle SPBU">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama SPBU <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_spbu" required>
+                      <div class="form-text">Masukkan nama SPBU lengkap</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Lokasi SPBU <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="lokasi_spbu" required>
+                      <div class="form-text">Masukkan lokasi SPBU</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Alamat Lengkap SPBU <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="alamat_spbu" rows="2" required></textarea>
+                    <div class="form-text">Masukkan alamat lengkap SPBU</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jumlah Nozzle yang Akan Ditera <span
+                          class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="jumlah_nozzle" min="1" required>
+                      <div class="form-text">Masukkan jumlah nozzle yang akan ditera</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Bahan Bakar</label>
+                      <select class="form-select" name="jenis_bahan_bakar">
+                        <option value="">Pilih Bahan Bakar</option>
+                        <option value="Pertamax">Pertamax</option>
+                        <option value="Pertalite">Pertalite</option>
+                        <option value="Solar">Solar</option>
+                        <option value="Dexlite">Dexlite</option>
+                        <option value="Premium">Premium</option>
+                      </select>
+                      <div class="form-text">Opsional - Pilih jenis bahan bakar</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Merek dan Type Dispenser</label>
+                    <input type="text" class="form-control" name="merek_dispenser" placeholder="Contoh: Tokheim, Wayne">
+                    <div class="form-text">Opsional - Merek dan type dispenser</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Tanggal Pengajuan <span class="text-danger">*</span></label>
+                      <input type="date" class="form-control" name="tanggal_pengajuan" required>
+                      <div class="form-text">Pilih tanggal pengajuan</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Periode Tera Ulang Sebelumnya</label>
+                      <input type="date" class="form-control" name="periode_tera_sebelumnya">
+                      <div class="form-text">Opsional - Tanggal tera ulang sebelumnya</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Keterangan Tambahan</label>
+                    <textarea class="form-control" name="keterangan_tambahan" rows="2"
+                      placeholder="Kondisi khusus atau permintaan tambahan..."></textarea>
+                    <div class="form-text">Opsional - Keterangan tambahan</div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Tera Ulang Nozzle</button>
+                </form>
+              </div>
+
+              <!-- Tera Ulang Tanki Mobil Form -->
+              <div id="tera-tanki-mobil" class="content-section">
+                <h2><i class="fas fa-truck-moving me-2"></i>Form Tera Ulang Tanki Mobil</h2>
+                <p class="lead">Pengajuan tera ulang tanki mobil pengangkut BBM dan cairan lainnya</p>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Tera Ulang Tanki Mobil">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Perusahaan <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_perusahaan" required>
+                      <div class="form-text">Masukkan nama perusahaan lengkap</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nomor Polisi Kendaraan <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nomor_polisi" required>
+                      <div class="form-text">Masukkan nomor polisi kendaraan</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Alamat Perusahaan <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="alamat_perusahaan" rows="2" required></textarea>
+                    <div class="form-text">Masukkan alamat lengkap perusahaan</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Merek dan Type Tanki <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="merek_tanki" required>
+                      <div class="form-text">Masukkan merek dan type tanki</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Kapasitas Tanki (Liter) <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="kapasitas_tanki" required>
+                      <div class="form-text">Masukkan kapasitas tanki dalam liter</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Jenis Cairan yang Diangkut <span class="text-danger">*</span></label>
+                    <select class="form-select" name="jenis_cairan" required>
+                      <option value="">Pilih Jenis Cairan</option>
+                      <option value="BBM (Bensin/Solar)">BBM (Bensin/Solar)</option>
+                      <option value="Minyak Goreng">Minyak Goreng</option>
+                      <option value="Bahan Kimia Cair">Bahan Kimia Cair</option>
+                      <option value="Air Minum">Air Minum</option>
+                      <option value="Lainnya">Lainnya</option>
+                    </select>
+                    <div class="form-text">Pilih jenis cairan yang diangkut</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Tanggal Pengajuan <span class="text-danger">*</span></label>
+                      <input type="date" class="form-control" name="tanggal_pengajuan" required>
+                      <div class="form-text">Pilih tanggal pengajuan</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Lokasi Tanki Saat Ini</label>
+                      <input type="text" class="form-control" name="lokasi_tanki">
+                      <div class="form-text">Opsional - Lokasi tanki saat ini</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Upload Dokumen Kendaraan</label>
+                    <input type="file" class="form-control" name="dokumen[]" multiple>
+                    <div class="form-text">Format: PDF, JPG, PNG (Maks. 5MB per file) - STNK, Foto Tanki, Surat
+                      Kepemilikan</div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Tera Ulang Tanki</button>
+                </form>
+              </div>
+
+              <!-- ===== LAYANAN INFORMASI - HALAMAN INFO ===== -->
+
+              <!-- Tera Ulang Timbangan Jembatan Info -->
+              <div id="tera-jembatan" class="content-section">
+                <h2><i class="fas fa-bridge me-2"></i>Informasi Tera Ulang Timbangan dengan Jembatan</h2>
+
+                <div class="info-section">
+                  <h4>Timbangan Jembatan (Weighbridge)</h4>
+                  <p>Layanan tera ulang untuk timbangan jembatan dengan kapasitas besar yang digunakan untuk menimbang
+                    kendaraan bermuatan.</p>
+
+                  <h5>Spesifikasi Teknis:</h5>
+                  <ul>
+                    <li><strong>Kapa sitas:</strong> 10 ton hingga 100 ton</li>
+                    <li><strong>Jenis:</strong> Timbangan jembatan elektronik dan mekanik</li>
+                    <li><strong>Akurasi:</strong> Kelas III dan IV</li>
+                    <li><strong>Platform:</strong> Baja dan beton</li>
+                  </ul>
+
+                  <h5>Prosedur Tera Ulang:</h5>
+                  <ol>
+                    <li>Pembersihan dan pemeriksaan visual platform timbangan</li>
+                    <li>Kalibrasi dengan anak timbangan standar</li>
+                    <li>Pengujian akurasi pada berbagai titik beban</li>
+                    <li>Pengujian repetabilitas dan linearitas</li>
+                    <li>Peneraan segel dan sertifikat</li>
+                  </ol>
+
+                  <h5 class="mt-4">Lokasi Timbangan Jembatan di Lhokseumawe:</h5>
+                  <div class="table-responsive mt-3">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Lokasi</th>
+                          <th>Kapasitas</th>
+                          <th>Jadwal Tera</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Pelabuhan Kuala Mamplam</td>
+                          <td>60 KiloLiter</td>
+                          <td>Setiap 6 bulan</td>
+                          <td><span class="badge bg-success">Aktif</span></td>
+                        </tr>
+                        <tr>
+                          <td>Pabrik PT. Arun</td>
+                          <td>100 KiloLiter</td>
+                          <td>Setiap 1 tahun</td>
+                          <td><span class="badge bg-success">Aktif</span></td>
+                        </tr>
+                        <tr>
+                          <td>Depot BBM Pertamina</td>
+                          <td>50 KiloLiter</td>
+                          <td>Setiap 6 bulan</td>
+                          <td><span class="badge bg-warning">Perlu Tera</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div class="alert alert-info mt-4">
+                    <strong>Informasi:</strong> Untuk jadwal tera ulang timbangan jembatan, hubungi:
+                    <a href="mailto:tera.jembatan@disperindagkop.go.id">tera.jembatan@disperindagkop.go.id</a>
+                    | Telp: (0645) 45844 ext. 123
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tera Ulang Tangki PT Arun Info -->
+              <div id="tera-arun" class="content-section">
+                <h2><i class="fas fa-industry me-2"></i>Informasi Tera Ulang Tangki PT Arun</h2>
+
+                <div class="info-section">
+                  <h4>Tera Ulang Tangki Penyimpanan PT Arun</h4>
+                  <p>Layanan khusus tera ulang tangki penyimpanan LNG dan gas di PT Arun NGL Company.</p>
+
+                  <h5>Jenis Tangki yang Ditera:</h5>
+                  <ul>
+                    <li><strong>Tangki LNG:</strong> Kapasitas 50.000 - 150.000 m³</li>
+                    <li><strong>Tangki Propana/Butana:</strong> Kapasitas 5.000 - 20.000 m³</li>
+                    <li><strong>Tangki Kondensat:</strong> Kapasitas 1.000 - 10.000 m³</li>
+                    <li><strong>Tangki Bahan Kimia:</strong> Berbagai kapasitas</li>
+                  </ul>
+
+                  <h5>Metode Tera Ulang:</h5>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <ul>
+                        <li><strong>Strapping Method:</strong> Pengukuran dimensi tangki</li>
+                        <li><strong>Volumetric Method:</strong> Kalibrasi dengan cairan standar</li>
+                        <li><strong>Water Draw Method:</strong> Metode penakaran air</li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6">
+                      <ul>
+                        <li><strong>Temperature Compensation:</strong> Koreksi suhu</li>
+                        <li><strong>Pressure Calibration:</strong> Kalibrasi tekanan</li>
+                        <li><strong>Leak Testing:</strong> Uji kebocoran</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <h5 class="mt-4">Jadwal Tera Ulang PT Arun:</h5>
+                  <div class="table-responsive mt-3">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Nomor Tangki</th>
+                          <th>Jenis</th>
+                          <th>Kapasitas</th>
+                          <th>Tera Terakhir</th>
+                          <th>Tera Berikutnya</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>T-101</td>
+                          <td>LNG</td>
+                          <td>120.000 m³</td>
+                          <td>15 Jan 2024</td>
+                          <td>15 Jan 2025</td>
+                        </tr>
+                        <tr>
+                          <td>T-205</td>
+                          <td>Propana</td>
+                          <td>15.000 m³</td>
+                          <td>20 Mar 2024</td>
+                          <td>20 Sep 2024</td>
+                        </tr>
+                        <tr>
+                          <td>T-308</td>
+                          <td>Kondensat</td>
+                          <td>8.000 m³</td>
+                          <td>10 Jun 2024</td>
+                          <td>10 Dec 2024</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <h5>Persyaratan Khusus:</h5>
+                  <ul>
+                    <li>Koordinasi dengan tim HSE PT Arun</li>
+                    <li>Peralatan safety lengkap</li>
+                    <li>Sertifikasi kompetensi petugas tera</li>
+                    <li>Work permit yang berlaku</li>
+                    <li>Kondisi tangki dalam keadaan bersih dan siap</li>
+                  </ul>
+
+                  <div class="alert alert-warning mt-4">
+                    <strong>Perhatian:</strong> Layanan tera ulang tangki PT Arun memerlukan koordinasi minimal 2 minggu
+                    sebelumnya.
+                    Hubungi: <a href="mailto:tera.arun@disperindagkop.go.id">tera.arun@disperindagkop.go.id</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER SECTION ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="../img/logo.png" alt="Logo Disperindagkop" class="footer-logo">
+        <div class="footer-info">
+          <h3>Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</h3>
+          <p>JL. H.Meunasah No. 1b Gp.Uteunkot Kec.Muara Dua<br>
+            No.Telp / Fax : (0645) 45844 Kota Lhokseumawe 24352<br>
+            <a href="mailto:disperindagkop@lhokseumawekota.go.id">disperindagkop@lhokseumawekota.go.id</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h2>#MulaiDariUsahaKecil</h2>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+          <li><a href="#">Peta Situs</a></li>
+          <li><a href="#">F.A.Q</a></li>
+          <li><a href="#">Lapor!</a></li>
+          <li><a href="#">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM) Kota Lhokseumawe. All Rights
+        Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/pelayanan.js"></script>
+</body>
+
+</html>

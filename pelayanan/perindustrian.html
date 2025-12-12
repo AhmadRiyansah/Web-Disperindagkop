@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perindustrian | Disperindagkop Kota Lhokseumawe</title>
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="pelayanan.css">
+</head>
+
+<body class="perindustrian-page">
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar text-white d-flex align-items-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>DISPERINDAGKOP | Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</span>
+      <div>
+        <a href="mailto:disperindagkop@lhokseumawekota.go.id" class="text-white me-3">
+          <i class="fa-solid fa-envelope me-1"></i> disperindagkop@lhokseumawekota.go.id</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../img/logo.png" alt="Logo" height="56">
+        <div class="brand-text ms-2">
+          <div class="brand-name">DISPERINDAGKOP</div>
+          <div class="brand-fullname">Dinas Perdagangan Perindustrian Koperasi</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Beranda</a></li>
+
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Profil</a>
+            <ul class="dropdown-menu">
+              <li><a href="../profil/profil-visimisi.html">Visi dan Misi</a></li>
+              <li><a href="../profil/profil-tentangkami.html">Tentang Kami</a></li>
+              <li><a href="../profil/profil-struktur.html">Struktur Organisasi</a></li>
+              <li><a href="../profil/profil-tupoksi.html">Tupoksi</a></li>
+            </ul>
+          </li>
+
+          <!-- DROPDOWN PELAYANAN YANG BARU -->
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Pelayanan</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="perindustrian.html">Perindustrian</a></li>
+              <li><a class="dropdown-item" href="perdagangan.html">Perdagangan</a></li>
+              <li><a class="dropdown-item" href="koperasi-ukm.html">Koperasi & UKM</a></li>
+              <li><a class="dropdown-item" href="metrologi-uptd.html">Metrologi UPTD</a></li>
+              <li><a class="dropdown-item" href="pasar-uptd.html">Pasar UPTD</a></li>
+            </ul>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="../pengumuman.html#pengumuman">Pengumuman</a></li>
+          <li class="nav-item"><a class="nav-link" href="../berita.html#berita">Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="../kontak.php">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Header Halaman -->
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title">Pelayanan</h1>
+      <p class="page-subtitle">Informasi dan perkembangan terbaru seputar perdagangan, perindustrian, dan koperasi di
+        Kota Lhokseumawe</p>
+    </div>
+  </header>
+
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <section class="perindustrian">
+    <div class="container">
+      <div class="content-wrapper">
+        <div class="row">
+
+
+          <!-- ===== SIDEBAR ===== -->
+          <div class="col-lg-3 sidebar">
+            <div class="sidebar-sticky">
+              <h5 class="sidebar-title">LAYANAN PERINDUSTRIAN</h5>
+
+              <div class="sidebar-content"> <!-- TAMBAHIN WRAPPER INI -->
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN ONLINE</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#izin-industri" class="sidebar-link">
+                        <i class="fas fa-file-alt me-2"></i>
+                        <span class="menu-text">Izin Industri</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#sinas" class="sidebar-link">
+                        <i class="fas fa-database me-2"></i>
+                        <span class="menu-text">Sinas</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#baristan" class="sidebar-link">
+                        <i class="fas fa-box me-2"></i>
+                        <span class="menu-text">Baristan</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="sidebar-divider"></div>
+
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN INFORMASI</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#hak-paten" class="sidebar-link">
+                        <i class="fas fa-certificate me-2"></i>
+                        <span class="menu-text">Hak Paten & SNI</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#dekanisasi" class="sidebar-link">
+                        <i class="fas fa-clipboard-check me-2"></i>
+                        <span class="menu-text">Dekanisasi</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#pendaftaran-merek" class="sidebar-link">
+                        <i class="fas fa-trademark me-2"></i>
+                        <span class="menu-text">Pendaftaran Merek</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div> <!-- END SIDEBAR CONTENT -->
+            </div>
+          </div>
+
+          <!-- ===== MAIN CONTENT AREA ===== -->
+          <div class="col-lg-9 main-content">
+            <div class="content-card">
+
+              <!-- Default Content dengan Arrow -->
+              <div id="default-content" class="content-section active">
+                <div class="welcome-simple text-center">
+                  <div class="welcome-icon-simple">
+                    <i class="fas fa-industry"></i>
+                  </div>
+                  <h2>Layanan Perindustrian</h2>
+                  <p class="lead">Selamat datang di layanan perindustrian DISPERINDAGKOP Kota Lhokseumawe</p>
+                  <div class="welcome-hint">
+                    <i class="fas fa-arrow-left me-2"></i>
+                    <small class="text-muted">Pilih menu di sebelah kiri untuk memulai</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== LAYANAN ONLINE - FORM ===== -->
+
+              <!-- Izin Industri Form -->
+              <div id="izin-industri" class="content-section">
+                <h2><i class="fas fa-file-contract me-2"></i>Form Pengajuan Izin Industri</h2>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Izin Industri">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Perusahaan <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_perusahaan" required
+                        pattern="[A-Za-z0-9\s.,\-]{3,100}"
+                        title="Nama perusahaan minimal 3 karakter, maksimal 100 karakter">
+                      <div class="invalid-feedback">
+                        Harap isi nama perusahaan dengan benar (minimal 3 karakter, hanya huruf, angka, spasi, titik,
+                        dan koma).
+                      </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Industri <span class="text-danger">*</span></label>
+                      <select class="form-select" name="jenis_industri" required>
+                        <option value="">Pilih Jenis Industri</option>
+                        <option value="kecil">Industri Kecil</option>
+                        <option value="menengah">Industri Menengah</option>
+                        <option value="besar">Industri Besar</option>
+                      </select>
+                      <div class="invalid-feedback">
+                        Silakan pilih jenis industri.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Alamat Lengkap <span class="text-danger">*</span></label>
+                      <textarea class="form-control" rows="3" name="alamat" required minlength="10" maxlength="500"
+                        title="Alamat minimal 10 karakter"></textarea>
+                      <div class="invalid-feedback">
+                        Alamat lengkap minimal 10 karakter.
+                      </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Telepon <span class="text-danger">*</span></label>
+                      <input type="tel" class="form-control" name="telepon" required
+                        pattern="(\+62|62|0)8[1-9][0-9]{7,10}$"
+                        title="Contoh: 08123456789, 628123456789, atau +628123456789" placeholder="08123456789">
+                      <div class="invalid-feedback">
+                        Format telepon tidak valid. Contoh: 08123456789
+                      </div>
+
+                      <label class="form-label mt-3">Email <span class="text-danger">*</span></label>
+                      <input type="email" class="form-control" name="email" required
+                        pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" placeholder="nama@perusahaan.com">
+                      <div class="invalid-feedback">
+                        Format email tidak valid. Contoh: nama@perusahaan.com
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Jenis Izin yang Diajukan <span class="text-danger">*</span></label>
+                    <select class="form-select" name="jenis_izin" required>
+                      <option value="">Pilih Jenis Izin</option>
+                      <option value="iui">Izin Usaha Industri (IUI)</option>
+                      <option value="prinsip">Izin Prinsip</option>
+                      <option value="lokasi">Izin Lokasi</option>
+                      <option value="tdi">Tanda Daftar Industri (TDI)</option>
+                    </select>
+                    <div class="invalid-feedback">
+                      Silakan pilih jenis izin.
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">NPWP Perusahaan</label>
+                    <input type="text" class="form-control" name="npwp" required
+                      pattern="\d{2}\.\d{3}\.\d{3}\.\d{1}-\d{3}\.\d{3}" title="Format NPWP: 12.345.678.9-012.345">
+                    <div class="invalid-feedback">
+                      Format NPWP tidak valid. Contoh: 12.345.678.9-012.345
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Upload Dokumen Pendukung <span class="text-danger">*</span></label>
+                    <input type="file" class="form-control" name="dokumen[]" required accept=".pdf,.jpg,.jpeg,.png"
+                      data-max-size="5242880" multiple required>
+                    <small class="text-muted">Format: PDF, JPG, PNG (Maks. 5MB per file). Wajib upload minimal 1
+                      dokumen.</small>
+                    <div class="invalid-feedback">
+                      Harap upload dokumen pendukung (PDF, JPG, atau PNG, maksimal 5MB).
+                    </div>
+                  </div>
+
+                  <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" name="validasi_data" required id="validasi-data">
+                    <label class="form-check-label" for="validasi-data">
+                      Saya menyatakan bahwa data yang diisi adalah benar dan sah
+                    </label>
+                    <div class="invalid-feedback">
+                      Anda harus menyetujui pernyataan ini sebelum mengajukan permohonan.
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Permohonan</button>
+                  <button type="reset" class="btn btn-outline-secondary btn-lg ms-2">Reset Form</button>
+                </form>
+              </div>
+
+              <!-- Sinas Form -->
+              <div id="sinas" class="content-section">
+                <h2><i class="fas fa-network-wired me-2"></i>Form Akses Sistem SINAS</h2>
+                <p class="text-muted">Field dengan <span class="text-danger">*</span> wajib diisi</p>
+
+                <form class="mt-4 needs-validation" novalidate data-form-type="Sinas">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Institusi/Perusahaan <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_institusi"
+                        placeholder="Masukkan nama institusi atau perusahaan" required>
+                      <div class="form-text">Contoh: PT. Contoh Indonesia, Universitas Contoh</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Akses <span class="text-danger">*</span></label>
+                      <select class="form-select" name="jenis_akses" required>
+                        <option value="">Pilih Jenis Akses</option>
+                        <option value="Akses Data Industri">Akses Data Industri</option>
+                        <option value="Laporan Statistik">Laporan Statistik</option>
+                        <option value="Monitoring Usaha">Monitoring Usaha</option>
+                        <option value="Akses Penuh">Akses Penuh</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Tujuan Penggunaan Data <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="tujuan_penggunaan" rows="3"
+                      placeholder="Jelaskan tujuan penggunaan data secara detail..." required></textarea>
+                    <div class="form-text">Contoh: Untuk penelitian akademik, analisis pasar, laporan internal</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Periode Data yang Dibutuhkan</label>
+                      <input type="text" class="form-control" name="periode_data"
+                        placeholder="Contoh: Tahun 2023-2024 atau Januari-Desember 2024">
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Contact Person <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="contact_person"
+                        placeholder="Masukkan nama contact person" required>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Request Akses</button>
+                </form>
+              </div>
+
+              <!-- Baristan Form -->
+              <div id="baristan" class="content-section">
+                <h2><i class="fas fa-cubes me-2"></i>Form Pengajuan Barang Standar</h2>
+                <p class="text-muted">Field dengan <span class="text-danger">*</span> wajib diisi</p>
+
+                <form class="mt-4 needs-validation" novalidate data-form-type="Baristan">
+                  <div class="mb-3">
+                    <label class="form-label">Nama Produk <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" name="nama_produk" required>
+                    <div class="form-text">Masukkan nama produk lengkap</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Kategori Produk</label>
+                      <select class="form-select" name="kategori_produk">
+                        <option value="">Pilih Kategori</option>
+                        <option value="Elektronik">Elektronik</option>
+                        <option value="Tekstil">Tekstil</option>
+                        <option value="Makanan & Minuman">Makanan & Minuman</option>
+                        <option value="Kimia">Kimia</option>
+                        <option value="Otomotif">Otomotif</option>
+                        <option value="Lainnya">Lainnya</option>
+                      </select>
+                      <div class="form-text">Pilih kategori produk</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Merek Dagang <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="merek_dagang" required>
+                      <div class="form-text">Masukkan merek dagang produk</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Spesifikasi Teknis</label>
+                    <textarea class="form-control" name="spesifikasi_teknis" rows="3"></textarea>
+                    <div class="form-text">Jelaskan spesifikasi teknis produk</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Jenis Sertifikasi <span class="text-danger">*</span></label>
+                    <select class="form-select" name="jenis_sertifikasi" required>
+                      <option value="">Pilih Sertifikasi</option>
+                      <option value="Sertifikasi SNI">Sertifikasi SNI</option>
+                      <option value="Sertifikasi Halal">Sertifikasi Halal</option>
+                      <option value="Sertifikasi Kualitas">Sertifikasi Kualitas</option>
+                      <option value="Verifikasi Barang Impor">Verifikasi Barang Impor</option>
+                      <option value="Sertifikasi Keamanan">Sertifikasi Keamanan</option>
+                    </select>
+                    <div class="form-text">Pilih jenis sertifikasi yang diajukan</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Upload Dokumen Produk <span class="text-danger">*</span></label>
+                    <input type="file" class="form-control" name="dokumen[]" multiple required>
+                    <div class="form-text">Format: PDF, JPG, PNG (maks. 5MB per file)</div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Sertifikasi</button>
+                </form>
+              </div>
+              <!-- ===== LAYANAN INFORMASI - HALAMAN INFO ===== -->
+
+              <!-- Hak Paten & SNI Info -->
+              <div id="hak-paten" class="content-section">
+                <h2><i class="fas fa-certificate me-2"></i>Informasi Hak Paten & SNI</h2>
+
+                <div class="info-section">
+                  <h4>Hak Paten</h4>
+                  <p><strong>Definisi:</strong> Hak eksklusif yang diberikan oleh negara kepada inventor atas hasil
+                    invensinya di bidang teknologi untuk jangka waktu tertentu.</p>
+
+                  <h5>Syarat Pengajuan Hak Paten:</h5>
+                  <ul>
+                    <li>Formulir permohonan yang telah diisi</li>
+                    <li>Deskripsi lengkap tentang invensi</li>
+                    <li>Gambar teknik (jika diperlukan)</li>
+                    <li>Klaim yang menjelaskan lingkup perlindungan</li>
+                    <li>Bukti pembayaran biaya permohonan</li>
+                  </ul>
+
+                  <h5>Prosedur Pendaftaran:</h5>
+                  <ol>
+                    <li>Pemeriksaan administratif</li>
+                    <li>Pengumuman dalam Berita Resmi Paten</li>
+                    <li>Pemeriksaan substantif</li>
+                    <li>Penerbitan sertifikat paten</li>
+                  </ol>
+                </div>
+
+                <div class="info-section mt-4">
+                  <h4>Standar Nasional Indonesia (SNI)</h4>
+                  <p><strong>Definisi:</strong> Standar yang ditetapkan oleh BSN dan berlaku secara nasional di
+                    Indonesia.</p>
+
+                  <h5>Manfaat Sertifikasi SNI:</h5>
+                  <ul>
+                    <li>Jaminan kualitas dan keamanan produk</li>
+                    <li>Meningkatkan daya saing pasar</li>
+                    <li>Perlindungan bagi konsumen</li>
+                    <li>Akses ke pasar yang lebih luas</li>
+                  </ul>
+
+                  <div class="alert alert-info mt-3">
+                    <strong>Informasi:</strong> Untuk konsultasi lebih lanjut, hubungi kami di <a
+                      href="mailto:paten-sni@disperindagkop.go.id">paten-sni@disperindagkop.go.id</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Dekanisasi Info -->
+              <div id="dekanisasi" class="content-section">
+                <h2><i class="fas fa-clipboard-list me-2"></i>Informasi Dekanisasi</h2>
+
+                <div class="info-section">
+                  <h4>Apa itu Dekanisasi?</h4>
+                  <p>Dekanisasi adalah proses pendaftaran dan verifikasi data usaha industri untuk database pemerintah
+                    yang bertujuan:</p>
+                  <ul>
+                    <li>Memetakan potensi industri daerah</li>
+                    <li>Memudahkan monitoring perkembangan usaha</li>
+                    <li>Sebagai dasar pembuatan kebijakan industri</li>
+                    <li>Fasilitasi akses permodalan dan bantuan</li>
+                  </ul>
+
+                  <h5>Keuntungan Mendaftar Dekanisasi:</h5>
+                  <ul>
+                    <li>Mendapatkan sertifikat dekanisasi</li>
+                    <li>Akses informasi program pemerintah</li>
+                    <li>Prioritas dalam bantuan dan fasilitasi</li>
+                    <li>Networking dengan pelaku industri lain</li>
+                  </ul>
+
+                  <h5>Syarat Pendaftaran:</h5>
+                  <ul>
+                    <li>Formulir pendaftaran dekanisasi</li>
+                    <li>Foto copy KTP pemilik usaha</li>
+                    <li>Foto copy NPWP perusahaan</li>
+                    <li>Data produksi dan tenaga kerja</li>
+                    <li>Dokumen legalitas usaha</li>
+                  </ul>
+
+                  <div class="alert alert-warning mt-3">
+                    <strong>Catatan:</strong> Pendaftaran dekanisasi <strong>GRATIS</strong> dan dapat dilakukan online.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pendaftaran Merek Info -->
+              <div id="pendaftaran-merek" class="content-section">
+                <h2><i class="fas fa-trademark me-2"></i>Informasi Pendaftaran Merek</h2>
+
+                <div class="info-section">
+                  <h4>Pendaftaran Merek Dagang</h4>
+                  <p>Perlindungan hukum untuk merek dagang yang digunakan pada produk/jasa Anda.</p>
+
+                  <h5>Syarat Pendaftaran Merek:</h5>
+                  <ul>
+                    <li>Formulir permohonan pendaftaran merek</li>
+                    <li>Contoh merek (logo) ukuran 9x9 cm</li>
+                    <li>Surat kuasa (jika melalui konsultan)</li>
+                    <li>Bukti pembayaran biaya permohonan</li>
+                    <li>KTP pemohon</li>
+                    <li>NPWP perusahaan</li>
+                    <li>Akta pendirian perusahaan (untuk badan hukum)</li>
+                  </ul>
+
+                  <h5>Kelas Merek yang Tersedia:</h5>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <ul>
+                        <li>Kelas 1-5: Produk kimia, cat, logam</li>
+                        <li>Kelas 6-14: Logam, mesin, perhiasan</li>
+                        <li>Kelas 15-22: Alat musik, kertas, plastik</li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6">
+                      <ul>
+                        <li>Kelas 23-34: Benang, tekstil, makanan</li>
+                        <li>Kelas 35-45: Jasa, perdagangan, pendidikan</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <h5>Proses Pendaftaran:</h5>
+                  <div class="process-timeline">
+                    <div class="process-step">
+                      <span class="step-number">1</span>
+                      <span class="step-text">Pemeriksaan Administratif (7 hari)</span>
+                    </div>
+                    <div class="process-step">
+                      <span class="step-number">2</span>
+                      <span class="step-text">Pengumuman (30 hari)</span>
+                    </div>
+                    <div class="process-step">
+                      <span class="step-number">3</span>
+                      <span class="step-text">Pemeriksaan Substantif (30 hari)</span>
+                    </div>
+                    <div class="process-step">
+                      <span class="step-number">4</span>
+                      <span class="step-text">Sertifikat Merek Diterbitkan</span>
+                    </div>
+                  </div>
+
+                  <div class="alert alert-success mt-4">
+                    <strong>Masa Berlaku:</strong> Sertifikat merek berlaku <strong>10 tahun</strong> dan dapat
+                    diperpanjang.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+  </section>
+
+  <!-- ===== FOOTER SECTION ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="../img/logo.png" alt="Logo Disperindagkop" class="footer-logo">
+        <div class="footer-info">
+          <h3>Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</h3>
+          <p>JL. H.Meunasah No. 1b Gp.Uteunkot Kec.Muara Dua<br>
+            No.Telp / Fax : (0645) 45844 Kota Lhokseumawe 24352<br>
+            <a href="mailto:disperindagkop@lhokseumawekota.go.id">disperindagkop@lhokseumawekota.go.id</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h2>#MulaiDariUsahaKecil</h2>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+          <li><a href="#">Peta Situs</a></li>
+          <li><a href="#">F.A.Q</a></li>
+          <li><a href="#">Lapor!</a></li>
+          <li><a href="#">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM) Kota Lhokseumawe. All Rights
+        Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/pelayanan.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pengumuman | Disperindagkop Kota Lhokseumawe</title>
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pengumuman.css">
+</head>
+
+<body class="pengumuman-page">
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar text-white d-flex align-items-center">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span>DISPERINDAGKOP | Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</span>
+    <div>
+      <a href="mailto:disperindagkop@lhokseumawekota.go.id" class="text-white me-3">
+  <i class="fa-solid fa-envelope me-1"></i> disperindagkop@lhokseumawekota.go.id</a>
+    </div>
+  </div>
+</div>
+
+   <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="img/logo.png" alt="Logo" height="56">
+      <div class="brand-text ms-2">
+        <div class="brand-name">DISPERINDAGKOP</div>
+        <div class="brand-fullname">Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</div>
+      </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+        
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link">Profil</a>
+          <ul class="dropdown-menu">
+            <li><a href="profil/profil-visimisi.html">Visi dan Misi</a></li>
+            <li><a href="profil/profil-tentangkami.html">Tentang Kami</a></li>
+            <li><a href="profil/profil-struktur.html">Struktur Organisasi</a></li>
+            <li><a href="profil/profil-tupoksi.html">Tupoksi</a></li>
+          </ul>
+        </li>
+
+        <!-- DROPDOWN PELAYANAN  -->
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link">Pelayanan</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="pelayanan/perindustrian.html">Perindustrian</a></li>
+            <li><a class="dropdown-item" href="pelayanan/perdagangan.html">Perdagangan</a></li>
+            <li><a class="dropdown-item" href="pelayanan/koperasi-ukm.html">Koperasi & UKM</a></li>
+            <li><a class="dropdown-item" href="pelayanan/metrologi-uptd.html">Metrologi UPTD</a></li>
+            <li><a class="dropdown-item" href="pelayanan/pasar-uptd.html">Pasar UPTD</a></li>
+          </ul>
+        </li>
+        
+        <li class="nav-item"><a class="nav-link active" href="pengumuman.html">Pengumuman</a></li>
+        <li class="nav-item"><a class="nav-link" href="berita.html">Berita</a></li>
+        <li class="nav-item"><a class="nav-link" href="kontak.php">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Header Halaman -->
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title">Pengumuman</h1>
+      <p class="page-subtitle">Informasi terbaru dan pengumuman resmi dari Disperindagkop Kota Lhokseumawe</p>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="main-content">
+    <div class="container">
+      <div class="content-wrapper">
+        <!-- Konten Utama -->
+        <div class="content-main">
+          <!-- Quick Filter Bidang -->
+          <div class="bidang-quick-filter">
+            <button class="bidang-filter-btn active" data-bidang="semua">Semua Bidang</button>
+            <button class="bidang-filter-btn" data-bidang="perindustrian">Perindustrian</button>
+            <button class="bidang-filter-btn" data-bidang="perdagangan">Perdagangan</button>
+            <button class="bidang-filter-btn" data-bidang="koperasi">Koperasi</button>
+            <button class="bidang-filter-btn" data-bidang="ukm">UKM</button>
+          </div>
+
+          <!-- Filter Section -->
+          <section class="filter-section">
+            <div class="filter-group">
+              <select class="filter-select" id="bidangFilter">
+                <option value="semua">Semua Bidang</option>
+                <option value="perindustrian">Perindustrian</option>
+                <option value="perdagangan">Perdagangan</option>
+                <option value="koperasi">Koperasi</option>
+                <option value="ukm">UKM</option>
+              </select>
+              
+              <select class="filter-select" id="kategoriFilter">
+                <option value="semua">Semua Kategori</option>
+                <option value="pengumuman-resmi">Pengumuman Resmi</option>
+                <option value="lowongan-kerja">Lowongan Kerja</option>
+                <option value="pengadaan">Pengadaan Barang/Jasa</option>
+                <option value="lelang">Lelang</option>
+                <option value="lainnya">Lainnya</option>
+              </select>
+              
+              <select class="filter-select" id="tahunFilter">
+                <option value="semua">Semua Tahun</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+              </select>
+              
+              <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="Cari pengumuman...">
+                <button class="search-btn">
+                  <i class="fas fa-search"></i>
+                </button>
+              </div>
+            </div>
+
+            
+          </section>
+
+          <!-- Daftar Pengumuman -->
+          <section class="pengumuman-list">
+            <!-- Pengumuman 1 - Perindustrian -->
+            <article class="pengumuman-card" data-bidang="perindustrian" data-kategori="pengumuman-resmi" data-tahun="2025">
+              <div class="pengumuman-header">
+                <span class="pengumuman-bidang bidang-perindustrian">Perindustrian</span>
+                <span class="pengumuman-badge">Pengumuman Resmi</span>
+              </div>
+              <div class="pengumuman-date">
+                <i class="far fa-calendar"></i>
+                15 Maret 2025
+              </div>
+              <h2 class="pengumuman-title">Bimbingan Teknis Industri Kreatif 2025</h2>
+              <p class="pengumuman-excerpt">
+                Disperindagkop mengundang pelaku industri kreatif untuk mengikuti bimbingan teknis peningkatan kualitas produk dan pemasaran digital. Acara akan diselenggarakan pada 25-27 Maret 2025 di Aula Disperindagkop.
+              </p>
+              <a href="#" class="read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Pengumuman 2 - Perdagangan -->
+            <article class="pengumuman-card" data-bidang="perdagangan" data-kategori="lowongan-kerja" data-tahun="2025">
+              <div class="pengumuman-header">
+                <span class="pengumuman-bidang bidang-perdagangan">Perdagangan</span>
+                <span class="pengumuman-badge badge-lowongan">Lowongan Kerja</span>
+              </div>
+              <div class="pengumuman-date">
+                <i class="far fa-calendar"></i>
+                12 Maret 2025
+              </div>
+              <h2 class="pengumuman-title">Sertifikasi Kompetensi Tenaga Perdagangan</h2>
+              <p class="pengumuman-excerpt">
+                Pendaftaran sertifikasi kompetensi bagi tenaga profesional di bidang perdagangan. Syarat dan jadwal dapat dilihat pada lampiran. Pendaftaran dibuka hingga 30 Maret 2025.
+              </p>
+              <a href="#" class="read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Pengumuman 3 - Koperasi -->
+            <article class="pengumuman-card" data-bidang="koperasi" data-kategori="pengadaan" data-tahun="2025">
+              <div class="pengumuman-header">
+                <span class="pengumuman-bidang bidang-koperasi">Koperasi</span>
+                <span class="pengumuman-badge badge-pengadaan">Pengadaan Barang</span>
+              </div>
+              <div class="pengumuman-date">
+                <i class="far fa-calendar"></i>
+                10 Maret 2025
+              </div>
+              <h2 class="pengumuman-title">Peningkatan Kapasitas Koperasi Mitra Dinas</h2>
+              <p class="pengumuman-excerpt">
+                Program peningkatan kapasitas manajemen dan permodalan bagi koperasi mitra Disperindagkop Kota Lhokseumawe tahun 2025. Pendaftaran dibuka untuk 50 koperasi terpilih.
+              </p>
+              <a href="#" class="read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Pengumuman 4 - UKM -->
+            <article class="pengumuman-card" data-bidang="ukm" data-kategori="pengumuman-resmi" data-tahun="2025">
+              <div class="pengumuman-header">
+                <span class="pengumuman-bidang bidang-ukm">UKM</span>
+                <span class="pengumuman-badge">Pengumuman Resmi</span>
+              </div>
+              <div class="pengumuman-date">
+                <i class="far fa-calendar"></i>
+                8 Maret 2025
+              </div>
+              <h2 class="pengumuman-title">Pendaftaran Bantuan Modal Usaha UMKM 2025</h2>
+              <p class="pengumuman-excerpt">
+                Dibuka pendaftaran bantuan modal usaha bagi UMKM terdampak dengan persyaratan dan mekanisme yang dapat diunduh pada link berikut. Batas pendaftaran 15 April 2025.
+              </p>
+              <a href="#" class="read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Pengumuman 5 - Perindustrian & Perdagangan -->
+            <article class="pengumuman-card" data-bidang="perindustrian" data-kategori="lelang" data-tahun="2025">
+              <div class="pengumuman-header">
+                <span class="pengumuman-bidang bidang-perindustrian">Perindustrian</span>
+                <span class="pengumuman-badge badge-lelang">Lelang</span>
+              </div>
+              <div class="pengumuman-date">
+                <i class="far fa-calendar"></i>
+                5 Maret 2025
+              </div>
+              <h2 class="pengumuman-title">Lelang Proyek Kawasan Industri Terpadu</h2>
+              <p class="pengumuman-excerpt">
+                Lelang pembangunan kawasan industri terpadu untuk mendukung pengembangan sektor industri dan perdagangan di Kota Lhokseumawe. Dokumen lelang dapat diambil mulai 10 Maret 2025.
+              </p>
+              <a href="#" class="read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </article>
+          </section>
+
+          <!-- Pagination -->
+          <div class="pagination-container">
+            <ul class="pagination">
+              <li class="page-item disabled">
+                <a class="page-link" href="#" tabindex="-1">
+                  <i class="fas fa-chevron-left"></i>
+                  Sebelumnya
+                </a>
+              </li>
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#">
+                  Selanjutnya
+                  <i class="fas fa-chevron-right"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <!-- Widget Pengumuman Terbaru -->
+          <div class="sidebar-widget">
+            <h3 class="widget-title">Pengumuman Terbaru</h3>
+            <ul class="recent-pengumuman">
+              <li>
+                <a href="#">Bimbingan Teknis Industri Kreatif 2025</a>
+                <div class="recent-date">
+                  <i class="far fa-calendar"></i>
+                  15 Maret 2025
+                </div>
+              </li>
+              <li>
+                <a href="#">Sertifikasi Kompetensi Tenaga Perdagangan</a>
+                <div class="recent-date">
+                  <i class="far fa-calendar"></i>
+                  12 Maret 2025
+                </div>
+              </li>
+              <li>
+                <a href="#">Peningkatan Kapasitas Koperasi Mitra Dinas</a>
+                <div class="recent-date">
+                  <i class="far fa-calendar"></i>
+                  10 Maret 2025
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Widget Informasi -->
+          <div class="sidebar-widget">
+            <h3 class="widget-title">Informasi</h3>
+            <div class="info-content">
+              <p>Untuk informasi lebih lanjut mengenai pengumuman resmi, silakan hubungi:</p>
+              <div class="contact-info">
+                <strong>Bagian Umum</strong>
+                Telp: (0645) 123456<br>
+                Email: umum@disperindagkop.go.id
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="img/logo.png" alt="Logo Disperindagkop" class="footer-logo">
+        <div class="footer-info">
+          <h3>DINAS PERDAGANGAN, PERINDUSTRIAN DAN KOPERASI</h3>
+          <p>Jl. Merdeka No. 10, Kota Lhokseumawe, Aceh<br>
+            Telp: (0645) 123456<br>
+            <a href="mailto:disperindagkop@lhokseumawekota.go.id">disperindagkop@lhokseumawekota.go.id</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h2>#MulaiDariUsahaKecil</h2>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+          <li><a href="#">Peta Situs</a></li>
+          <li><a href="#">F.A.Q</a></li>
+          <li><a href="#">Lapor!</a></li>
+          <li><a href="profil/profil-tentangkami.html">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Dinas Perdagangan, Perindustrian, dan Koperasi Kota Lhokseumawe. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/pengumuman.js"></script>
+</body>
+</html>

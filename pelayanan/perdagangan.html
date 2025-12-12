@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perdagangan | Disperindagkop Kota Lhokseumawe</title>
+
+  <!-- ===== GOOGLE FONTS ===== -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="pelayanan.css">
+</head>
+
+<body class="perdagangan-page">
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar text-white d-flex align-items-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>DISPERINDAGKOP | Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</span>
+      <div>
+        <a href="mailto:disperindagkop@lhokseumawekota.go.id" class="text-white me-3">
+          <i class="fa-solid fa-envelope me-1"></i> disperindagkop@lhokseumawekota.go.id</a>
+      </div>
+    </div>
+  </div>
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../img/logo.png" alt="Logo" height="56">
+        <div class="brand-text ms-2">
+          <div class="brand-name">DISPERINDAGKOP</div>
+          <div class="brand-fullname">Dinas Perdagangan Perindustrian Koperasi</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Beranda</a></li>
+
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Profil</a>
+            <ul class="dropdown-menu">
+              <li><a href="../profil/profil-visimisi.html">Visi dan Misi</a></li>
+              <li><a href="../profil/profil-tentangkami.html">Tentang Kami</a></li>
+              <li><a href="../profil/profil-struktur.html">Struktur Organisasi</a></li>
+              <li><a href="../profil/profil-tupoksi.html">Tupoksi</a></li>
+            </ul>
+          </li>
+
+          <!-- DROPDOWN PELAYANAN YANG BARU -->
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Pelayanan</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="perindustrian.html">Perindustrian</a></li>
+              <li><a class="dropdown-item" href="perdagangan.html">Perdagangan</a></li>
+              <li><a class="dropdown-item" href="koperasi-ukm.html">Koperasi & UKM</a></li>
+              <li><a class="dropdown-item" href="metrologi-uptd.html">Metrologi UPTD</a></li>
+              <li><a class="dropdown-item" href="pasar-uptd.html">Pasar UPTD</a></li>
+            </ul>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="../pengumuman.html#pengumuman">Pengumuman</a></li>
+          <li class="nav-item"><a class="nav-link" href="../berita.html#berita">Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="../kontak.php">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header Halaman -->
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title">Pelayanan</h1>
+      <p class="page-subtitle">Informasi dan layanan terbaru seputar perdagangan di Kota Lhokseumawe</p>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <section class="perdagangan">
+    <div class="container">
+      <div class="content-wrapper">
+        <div class="row">
+          <!-- ===== SIDEBAR ===== -->
+          <div class="col-lg-3 sidebar">
+            <div class="sidebar-sticky">
+              <h5 class="sidebar-title">LAYANAN PERDAGANGAN</h5>
+
+              <div class="sidebar-content">
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN ONLINE</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#pameran" class="sidebar-link">
+                        <i class="fas fa-calendar-alt me-2"></i>
+                        <span class="menu-text">Pameran Dalam & Luar Negeri</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#sarana-distribusi" class="sidebar-link">
+                        <i class="fas fa-warehouse me-2"></i>
+                        <span class="menu-text">Sarana Distribusi Perdagangan</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="sidebar-divider"></div>
+
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN INFORMASI</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#harga-pasar" class="sidebar-link">
+                        <i class="fas fa-chart-line me-2"></i>
+                        <span class="menu-text">Harga Pasar</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#perlindungan-konsumen" class="sidebar-link">
+                        <i class="fas fa-shield-alt me-2"></i>
+                        <span class="menu-text">Perlindungan Konsumen</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#penertiban-pasar" class="sidebar-link">
+                        <i class="fas fa-balance-scale me-2"></i>
+                        <span class="menu-text">Penertiban Pasar</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== MAIN CONTENT AREA ===== -->
+          <div class="col-lg-9 main-content">
+            <div class="content-card">
+              <!-- Default Content -->
+              <div id="default-content" class="content-section active">
+                <div class="welcome-simple text-center">
+                  <div class="welcome-icon-simple">
+                    <i class="fas fa-store"></i>
+                  </div>
+                  <h2>Layanan Perdagangan</h2>
+                  <p class="lead">Selamat datang di layanan perdagangan DISPERINDAGKOP Kota Lhokseumawe</p>
+                  <div class="welcome-hint">
+                    <i class="fas fa-arrow-left me-2"></i>
+                    <small class="text-muted">Pilih menu di sebelah kiri untuk memulai</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== LAYANAN ONLINE - FORM ===== -->
+
+              <!-- Pameran Form -->
+              <div id="pameran" class="content-section">
+                <h2><i class="fas fa-calendar-alt me-2"></i>Form Pendaftaran Pameran</h2>
+                <p class="lead">Pendaftaran partisipasi dalam pameran dalam dan luar negeri</p>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Pameran Perdagangan">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Perusahaan/UKM <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_perusahaan" required>
+                      <div class="form-text">Masukkan nama perusahaan atau UKM</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Usaha <span class="text-danger">*</span></label>
+                      <select class="form-select" name="jenis_usaha" required>
+                        <option value="">Pilih Jenis Usaha</option>
+                        <option value="Makanan & Minuman">Makanan & Minuman</option>
+                        <option value="Kerajinan Tangan">Kerajinan Tangan</option>
+                        <option value="Fashion">Fashion</option>
+                        <option value="Teknologi">Teknologi</option>
+                        <option value="Lainnya">Lainnya</option>
+                      </select>
+                      <div class="form-text">Pilih jenis usaha utama</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Jenis Pameran <span class="text-danger">*</span></label>
+                    <select class="form-select" name="jenis_pameran" required>
+                      <option value="">Pilih Jenis Pameran</option>
+                      <option value="Pameran Dalam Negeri">Pameran Dalam Negeri</option>
+                      <option value="Pameran Luar Negeri">Pameran Luar Negeri</option>
+                      <option value="Trade Expo">Trade Expo</option>
+                      <option value="Exhibition">Exhibition</option>
+                    </select>
+                    <div class="form-text">Pilih jenis pameran yang akan diikuti</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Tanggal Pameran <span class="text-danger">*</span></label>
+                      <input type="date" class="form-control" name="tanggal_pameran" required>
+                      <div class="form-text">Pilih tanggal pelaksanaan pameran</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Lokasi Pameran <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="lokasi_pameran"
+                        placeholder="Contoh: Jakarta Convention Center" required>
+                      <div class="form-text">Masukkan lokasi penyelenggaraan pameran</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Produk yang akan Dipamerkan <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="produk_dipamerkan" rows="3"
+                      placeholder="Jelaskan produk yang akan dipamerkan secara detail..." required></textarea>
+                    <div class="form-text">Deskripsi lengkap produk yang akan ditampilkan</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Upload Katalog Produk</label>
+                    <input type="file" class="form-control" name="dokumen[]" multiple>
+                    <div class="form-text">Format: PDF, JPG, PNG (Maks. 5MB per file) - Brosur, katalog, foto produk
+                    </div>
+                  </div>
+
+                  <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" required>
+                    <label class="form-check-label">
+                      Saya menyatakan bahwa data yang diisi adalah benar dan sah
+                    </label>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Daftar Pameran</button>
+                </form>
+              </div>
+
+              <!-- Sarana Distribusi Form -->
+              <div id="sarana-distribusi" class="content-section">
+                <h2><i class="fas fa-warehouse me-2"></i>Form Perizinan Sarana Distribusi</h2>
+                <p class="lead">Pengajuan perizinan untuk sarana dan prasarana distribusi perdagangan</p>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Sarana Distribusi">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Perusahaan <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_perusahaan" required>
+                      <div class="form-text">Masukkan nama perusahaan lengkap</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Sarana Distribusi <span class="text-danger">*</span></label>
+                      <select class="form-select" name="jenis_sarana" required>
+                        <option value="">Pilih Jenis Sarana</option>
+                        <option value="Gudang Penyimpanan">Gudang Penyimpanan</option>
+                        <option value="Pusat Distribusi">Pusat Distribusi</option>
+                        <option value="Terminal Agrobisnis">Terminal Agrobisnis</option>
+                        <option value="Pasar Induk">Pasar Induk</option>
+                        <option value="Pasar Modern">Pasar Modern</option>
+                      </select>
+                      <div class="form-text">Pilih jenis sarana distribusi</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Alamat Lengkap Sarana <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="alamat_sarana" rows="3"
+                      placeholder="Jl. Contoh No. 123, Kelurahan, Kecamatan, Kota..." required></textarea>
+                    <div class="form-text">Masukkan alamat lengkap lokasi sarana</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-4 mb-3">
+                      <label class="form-label">Luas Lahan (m²) <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="luas_lahan" min="1" required>
+                      <div class="form-text">Luas total lahan dalam meter persegi</div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                      <label class="form-label">Luas Bangunan (m²) <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="luas_bangunan" min="1" required>
+                      <div class="form-text">Luas bangunan dalam meter persegi</div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                      <label class="form-label">Kapasitas Penyimpanan</label>
+                      <input type="text" class="form-control" name="kapasitas_penyimpanan"
+                        placeholder="Contoh: 100 ton, 5000 unit">
+                      <div class="form-text">Kapasitas penyimpanan (ton, unit, dll)</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Jenis Komoditas yang Didistribusikan <span
+                        class="text-danger">*</span></label>
+                    <select class="form-select" name="jenis_komoditas" required>
+                      <option value="">Pilih Komoditas</option>
+                      <option value="Bahan Pokok">Bahan Pokok</option>
+                      <option value="Hasil Pertanian">Hasil Pertanian</option>
+                      <option value="Hasil Perikanan">Hasil Perikanan</option>
+                      <option value="Barang Industri">Barang Industri</option>
+                      <option value="Lainnya">Lainnya</option>
+                    </select>
+                    <div class="form-text">Pilih jenis komoditas utama</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Upload Dokumen Pendukung</label>
+                    <input type="file" class="form-control" name="dokumen[]" multiple>
+                    <div class="form-text">Format: PDF, JPG, PNG (Maks. 5MB per file) - SIUP, IMB, Sertifikat Tanah, dll
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Perizinan</button>
+                </form>
+              </div>
+
+              <!-- ===== LAYANAN INFORMASI - HALAMAN INFO ===== -->
+
+              <!-- Harga Pasar Info -->
+              <div id="harga-pasar" class="content-section">
+                <h2><i class="fas fa-chart-line me-2"></i>Informasi Harga Pasar</h2>
+
+                <div class="info-section">
+                  <h4>Monitoring Harga Harian</h4>
+                  <p>Informasi terkini tentang perkembangan harga komoditas pokok di pasar tradisional dan modern Kota
+                    Lhokseumawe.</p>
+
+                  <div class="table-responsive mt-4">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Komoditas</th>
+                          <th>Harga (Rp)</th>
+                          <th>Perubahan</th>
+                          <th>Trend</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Beras Premium</td>
+                          <td>12.500</td>
+                          <td>+200</td>
+                          <td><i class="fas fa-arrow-up text-success"></i></td>
+                        </tr>
+                        <tr>
+                          <td>Minyak Goreng</td>
+                          <td>15.000</td>
+                          <td>-500</td>
+                          <td><i class="fas fa-arrow-down text-danger"></i></td>
+                        </tr>
+                        <tr>
+                          <td>Gula Pasir</td>
+                          <td>13.000</td>
+                          <td>0</td>
+                          <td><i class="fas fa-minus text-secondary"></i></td>
+                        </tr>
+                        <tr>
+                          <td>Telur Ayam</td>
+                          <td>28.000</td>
+                          <td>+1.000</td>
+                          <td><i class="fas fa-arrow-up text-success"></i></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <h5 class="mt-4">Pasar yang Dimonitor:</h5>
+                  <ul>
+                    <li>Pasar Sentral Lhokseumawe</li>
+                    <li>Pasar Muara Dua</li>
+                    <li>Pasar Blang Pase</li>
+                    <li>Pasar Modern</li>
+                  </ul>
+
+                  <div class="alert alert-info mt-4">
+                    <strong>Update:</strong> Harga diperbarui setiap hari pukul 08.00 WIB.
+                    <a href="#" class="fw-bold">Download Data Lengkap</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Perlindungan Konsumen Info -->
+              <div id="perlindungan-konsumen" class="content-section">
+                <h2><i class="fas fa-shield-alt me-2"></i>Informasi Perlindungan Konsumen</h2>
+
+                <div class="info-section">
+                  <h4>Hak-Hak Konsumen</h4>
+                  <p>Berdasarkan Undang-Undang No. 8 Tahun 1999 tentang Perlindungan Konsumen, Anda memiliki hak:</p>
+
+                  <ul>
+                    <li>Kenyamanan, keamanan, dan keselamatan dalam mengkonsumsi barang dan/atau jasa</li>
+                    <li>Memilih barang dan/atau jasa serta mendapatkan barang dan/atau jasa tersebut sesuai dengan nilai
+                      tukar dan kondisi serta jaminan yang dijanjikan</li>
+                    <li>Informasi yang benar, jelas, dan jujur mengenai kondisi dan jaminan barang dan/atau jasa</li>
+                    <li>Pendapat dan keluhan atas barang dan/atau jasa yang digunakan</li>
+                    <li>Pembinaan dan pendidikan konsumen</li>
+                    <li>Diperlakukan atau dilayani secara benar dan jujur serta tidak diskriminatif</li>
+                  </ul>
+
+                  <h5 class="mt-4">Cara Melakukan Pengaduan:</h5>
+                  <ol>
+                    <li>Kumpulkan bukti transaksi (struk, invoice, kwitansi)</li>
+                    <li>Foto barang yang bermasalah (jika ada)</li>
+                    <li>Hubungi kami melalui:
+                      <ul>
+                        <li>Email: <a
+                            href="mailto:perlindungan.konsumen@disperindagkop.go.id">perlindungan.konsumen@disperindagkop.go.id</a>
+                        </li>
+                        <li>Telepon: (0645) 45844</li>
+                        <li>Datang langsung ke kantor DISPERINDAGKOP</li>
+                      </ul>
+                    </li>
+                    <li>Isi formulir pengaduan yang disediakan</li>
+                    <li>Tunggu proses verifikasi dan penanganan</li>
+                  </ol>
+
+                  <div class="alert alert-warning mt-4">
+                    <strong>Tips:</strong> Selalu simpan bukti transaksi dan periksa barang sebelum membayar.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Penertiban Pasar Info -->
+              <div id="penertiban-pasar" class="content-section">
+                <h2><i class="fas fa-balance-scale me-2"></i>Informasi Penertiban Pasar</h2>
+
+                <div class="info-section">
+                  <h4>Pengawasan dan Penertiban Pasar</h4>
+                  <p>Program penertiban pasar bertujuan menciptakan iklim usaha yang sehat dan perlindungan bagi
+                    konsumen.</p>
+
+                  <h5>Bidang Pengawasan:</h5>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <ul>
+                        <li>Pengawasan metrologi (timbangan, takaran)</li>
+                        <li>Pengawasan label dan merek</li>
+                        <li>Pengawasan harga eceran tertinggi</li>
+                        <li>Pengawasan barang beredar</li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6">
+                      <ul>
+                        <li>Penertiban pasar tradisional</li>
+                        <li>Pengawasan pasar modern</li>
+                        <li>Penindakan terhadap praktek monopoli</li>
+                        <li>Pengawasan iklan dan promosi</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <h5 class="mt-4">Sanksi Pelanggaran:</h5>
+                  <ul>
+                    <li>Peringatan tertulis</li>
+                    <li>Denda administratif</li>
+                    <li>Pencabutan izin usaha</li>
+                    <li>Penarikan barang dari peredaran</li>
+                  </ul>
+
+                  <h5 class="mt-4">Peraturan Terkait:</h5>
+                  <ul>
+                    <li>Undang-Undang No. 7 Tahun 2014 tentang Perdagangan</li>
+                    <li>Peraturan Menteri Perdagangan tentang Penertiban Pasar</li>
+                    <li>Peraturan Daerah tentang Ketertiban Pasar</li>
+                  </ul>
+
+                  <div class="alert alert-info mt-4">
+                    <strong>Laporan:</strong> Untuk melaporkan pelanggaran di pasar, hubungi:
+                    <a href="mailto:penertiban.pasar@disperindagkop.go.id">penertiban.pasar@disperindagkop.go.id</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER SECTION ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="../img/logo.png" alt="Logo Disperindagkop" class="footer-logo">
+        <div class="footer-info">
+          <h3>Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</h3>
+          <p>JL. H.Meunasah No. 1b Gp.Uteunkot Kec.Muara Dua<br>
+            No.Telp / Fax : (0645) 45844 Kota Lhokseumawe 24352<br>
+            <a href="mailto:disperindagkop@lhokseumawekota.go.id">disperindagkop@lhokseumawekota.go.id</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h2>#MulaiDariUsahaKecil</h2>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+          <li><a href="#">Peta Situs</a></li>
+          <li><a href="#">F.A.Q</a></li>
+          <li><a href="#">Lapor!</a></li>
+          <li><a href="#">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM) Kota Lhokseumawe. All Rights
+        Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/pelayanan.js"></script>
+</body>
+
+</html>

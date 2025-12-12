@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koperasi & UKM | Disperindagkop Kota Lhokseumawe</title>
+
+  <!-- ===== GOOGLE FONTS ===== -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="pelayanan.css">
+</head>
+
+<body class="koperasi-ukm-page">
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar text-white d-flex align-items-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>DISPERINDAGKOP | Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</span>
+      <div>
+        <a href="mailto:disperindagkop@lhokseumawekota.go.id" class="text-white me-3">
+          <i class="fa-solid fa-envelope me-1"></i> disperindagkop@lhokseumawekota.go.id</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../img/logo.png" alt="Logo" height="56">
+        <div class="brand-text ms-2">
+          <div class="brand-name">DISPERINDAGKOP</div>
+          <div class="brand-fullname">Dinas Perdagangan Perindustrian Koperasi</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Beranda</a></li>
+
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Profil</a>
+            <ul class="dropdown-menu">
+              <li><a href="../profil/profil-visimisi.html">Visi dan Misi</a></li>
+              <li><a href="../profil/profil-tentangkami.html">Tentang Kami</a></li>
+              <li><a href="../profil/profil-struktur.html">Struktur Organisasi</a></li>
+              <li><a href="../profil/profil-tupoksi.html">Tupoksi</a></li>
+            </ul>
+          </li>
+
+          <!-- DROPDOWN PELAYANAN YANG BARU -->
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Pelayanan</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="perindustrian.html">Perindustrian</a></li>
+              <li><a class="dropdown-item" href="perdagangan.html">Perdagangan</a></li>
+              <li><a class="dropdown-item" href="koperasi-ukm.html">Koperasi & UKM</a></li>
+              <li><a class="dropdown-item" href="metrologi-uptd.html">Metrologi UPTD</a></li>
+              <li><a class="dropdown-item" href="pasar-uptd.html">Pasar UPTD</a></li>
+            </ul>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="../pengumuman.html#pengumuman">Pengumuman</a></li>
+          <li class="nav-item"><a class="nav-link" href="../berita.html#berita">Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="../kontak.php">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Header Halaman -->
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title">Pelayanan</h1>
+      <p class="page-subtitle">Informasi dan layanan terbaru seputar koperasi dan UMKM di Kota Lhokseumawe</p>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <section class="koperasi-ukm">
+    <div class="container">
+      <div class="content-wrapper">
+        <div class="row">
+          <!-- ===== SIDEBAR ===== -->
+          <div class="col-lg-3 sidebar">
+            <div class="sidebar-sticky">
+              <h5 class="sidebar-title">LAYANAN KOPERASI & UKM</h5>
+
+              <div class="sidebar-content">
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN ONLINE</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#pendirian-koperasi" class="sidebar-link">
+                        <i class="fas fa-handshake me-2"></i>
+                        <span class="menu-text">Pendirian Koperasi Baru</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#bantuan-sosial" class="sidebar-link">
+                        <i class="fas fa-hands-helping me-2"></i>
+                        <span class="menu-text">Bantuan Sosial UMKM</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#rapat-tahunan" class="sidebar-link">
+                        <i class="fas fa-users me-2"></i>
+                        <span class="menu-text">Pelayanan Rapat Tahunan</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="sidebar-divider"></div>
+
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN INFORMASI</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#kesehatan-koperasi" class="sidebar-link">
+                        <i class="fas fa-heartbeat me-2"></i>
+                        <span class="menu-text">Kesehatan Koperasi Simpan Pinjam</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#koperasi-merah-putih" class="sidebar-link">
+                        <i class="fas fa-flag me-2"></i>
+                        <span class="menu-text">Koperasi Merah Putih</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#penyuluhan-umkm" class="sidebar-link">
+                        <i class="fas fa-chalkboard-teacher me-2"></i>
+                        <span class="menu-text">Penyuluhan UMKM</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== MAIN CONTENT AREA ===== -->
+          <div class="col-lg-9 main-content">
+            <div class="content-card">
+              <!-- Default Content -->
+              <div id="default-content" class="content-section active">
+                <div class="welcome-simple text-center">
+                  <div class="welcome-icon-simple">
+                    <i class="fas fa-hand-holding-usd"></i>
+                  </div>
+                  <h2>Layanan Koperasi & UKM</h2>
+                  <p class="lead">Selamat datang di layanan koperasi dan UMKM DISPERINDAGKOP Kota Lhokseumawe</p>
+                  <div class="welcome-hint">
+                    <i class="fas fa-arrow-left me-2"></i>
+                    <small class="text-muted">Pilih menu di sebelah kiri untuk memulai</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== LAYANAN ONLINE - FORM ===== -->
+
+              <!-- Pendirian Koperasi Form -->
+              <div id="pendirian-koperasi" class="content-section">
+                <h2><i class="fas fa-handshake me-2"></i>Form Pendirian Koperasi Baru</h2>
+                <p class="lead">Pengajuan pendirian koperasi baru di wilayah Kota Lhokseumawe</p>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Pendirian Koperasi">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Koperasi <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_koperasi" required>
+                      <div class="form-text">Masukkan nama koperasi lengkap</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Koperasi <span class="text-danger">*</span></label>
+                      <select class="form-select" name="jenis_koperasi" required>
+                        <option value="">Pilih Jenis Koperasi</option>
+                        <option value="Koperasi Simpan Pinjam / Syariah">Koperasi Simpan Pinjam / Syariah</option>
+                        <option value="Koperasi Konsumen">Koperasi Konsumen</option>
+                        <option value="Koperasi Produsen">Koperasi Produsen</option>
+                        <option value="Koperasi Pemasaran">Koperasi Pemasaran</option>
+                        <option value="Koperasi Jasa">Koperasi Jasa</option>
+                      </select>
+                      <div class="form-text">Pilih jenis koperasi</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Alamat Lengkap Koperasi <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="alamat_koperasi" rows="3" required></textarea>
+                    <div class="form-text">Masukkan alamat lengkap koperasi</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jumlah Anggota Pendiri <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="jumlah_anggota" min="20" required>
+                      <div class="form-text">Minimal 20 anggota pendiri</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Modal Awal (Rp) <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="modal_awal" required>
+                      <div class="form-text">Masukkan modal awal dalam Rupiah</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Bidang Usaha <span class="text-danger">*</span></label>
+                    <select class="form-select" name="bidang_usaha" required>
+                      <option value="">Pilih Bidang Usaha</option>
+                      <option value="Simpan Pinjam / Syariah">Simpan Pinjam / Syariah</option>
+                      <option value="Perdagangan">Perdagangan</option>
+                      <option value="Pertanian">Pertanian</option>
+                      <option value="Perikanan">Perikanan</option>
+                      <option value="Industri Kecil">Industri Kecil</option>
+                      <option value="Jasa">Jasa</option>
+                    </select>
+                    <div class="form-text">Pilih bidang usaha utama</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Upload Berkas Pendirian</label>
+                    <input type="file" class="form-control" name="dokumen[]" multiple>
+                    <div class="form-text">Format: PDF, JPG, PNG (Maks. 5MB per file) - AD/ART, Permohonan Pendirian,
+                      Rekening awal, dll</div>
+                  </div>
+
+                  <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" required>
+                    <label class="form-check-label">
+                      Saya menyatakan bahwa data yang diisi adalah benar dan sah
+                    </label>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Pendirian</button>
+                </form>
+              </div>
+
+              <!-- Bantuan Sosial UMKM Form -->
+              <div id="bantuan-sosial" class="content-section">
+                <h2><i class="fas fa-hands-helping me-2"></i>Form Bantuan Sosial UMKM</h2>
+                <p class="lead">Pengajuan bantuan sosial untuk Usaha Mikro, Kecil dan Menengah</p>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Bantuan Sosial UMKM">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Pemohon <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_pemohon" required>
+                      <div class="form-text">Masukkan nama lengkap pemohon</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Usaha <span class="text-danger">*</span></label>
+                      <select class="form-select" name="jenis_usaha" required>
+                        <option value="">Pilih Jenis Usaha</option>
+                        <option value="Usaha Mikro">Usaha Mikro</option>
+                        <option value="Usaha Kecil">Usaha Kecil</option>
+                        <option value="Usaha Menengah">Usaha Menengah</option>
+                      </select>
+                      <div class="form-text">Pilih kategori usaha</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Nama Usaha <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" name="nama_usaha" required>
+                    <div class="form-text">Masukkan nama usaha</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Alamat Usaha <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="alamat_usaha" rows="3" required></textarea>
+                    <div class="form-text">Masukkan alamat lengkap usaha</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Bantuan yang Diajukan <span class="text-danger">*</span></label>
+                      <select class="form-select" name="jenis_bantuan" required>
+                        <option value="">Pilih Jenis Bantuan</option>
+                        <option value="Modal Usaha">Modal Usaha</option>
+                        <option value="Alat Produksi">Alat Produksi</option>
+                        <option value="Pelatihan">Pelatihan</option>
+                        <option value="Bantuan Pemasaran">Bantuan Pemasaran</option>
+                        <option value="Bantuan Teknologi">Bantuan Teknologi</option>
+                      </select>
+                      <div class="form-text">Pilih jenis bantuan yang diperlukan</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Besaran Bantuan yang Diperlukan (Rp)</label>
+                      <input type="number" class="form-control" name="besaran_bantuan">
+                      <div class="form-text">Opsional - Masukkan nominal bantuan</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Deskripsi Usaha dan Permasalahan <span
+                        class="text-danger">*</span></label>
+                    <textarea class="form-control" name="deskripsi_usaha" rows="3"
+                      placeholder="Jelaskan usaha Anda dan alasan membutuhkan bantuan..." required></textarea>
+                    <div class="form-text">Jelaskan detail usaha dan kebutuhan bantuan</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Upload Berkas Usaha</label>
+                    <input type="file" class="form-control" name="dokumen[]" multiple>
+                    <div class="form-text">Format: PDF, JPG, PNG (Maks. 5MB per file) - Surat Permohonan, DTKS, Foto
+                      Usaha, SKU</div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Bantuan</button>
+                </form>
+              </div>
+
+              <!-- Rapat Tahunan Form -->
+              <div id="rapat-tahunan" class="content-section">
+                <h2><i class="fas fa-users me-2"></i>Form Pelayanan Rapat Tahunan Koperasi</h2>
+                <p class="lead">Pendaftaran dan pengajuan fasilitas untuk rapat tahunan koperasi</p>
+                <form class="mt-4 needs-validation" novalidate data-form-type="Rapat Tahunan Koperasi">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Koperasi <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_koperasi" required>
+                      <div class="form-text">Masukkan nama koperasi lengkap</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nomor Badan Hukum</label>
+                      <input type="text" class="form-control" name="nomor_badan_hukum">
+                      <div class="form-text">Opsional - Masukkan nomor badan hukum koperasi</div>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Rapat Tahunan Ke- <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="rapat_ke" min="1" required>
+                      <div class="form-text">Masukkan angka urutan rapat tahunan</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Tahun Berdiri Koperasi <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="tahun_berdiri" min="1900" max="2025" required>
+                      <div class="form-text">Tahun koperasi mulai beroperasi</div>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Tanggal Rapat <span class="text-danger">*</span></label>
+                      <input type="date" class="form-control" name="tanggal_rapat" required>
+                      <div class="form-text">Pilih tanggal pelaksanaan rapat</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Waktu Rapat <span class="text-danger">*</span></label>
+                      <input type="time" class="form-control" name="waktu_rapat" required>
+                      <div class="form-text">Pilih waktu pelaksanaan rapat</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Tempat Rapat <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" name="tempat_rapat" required>
+                    <div class="form-text">Masukkan lokasi rapat</div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Perkiraan Jumlah Peserta <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="jumlah_peserta" required>
+                      <div class="form-text">Perkiraan jumlah peserta rapat</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Fasilitas yang Dibutuhkan</label>
+                      <select class="form-select" name="jenis_fasilitas">
+                        <option value="">Pilih Fasilitas</option>
+                        <option value="Ruang Meeting">Ruang Meeting</option>
+                        <option value="Sound System">Sound System</option>
+                        <option value="Proyektor">Proyektor</option>
+                        <option value="Konsumsi">Konsumsi</option>
+                        <option value="Dokumentasi">Dokumentasi</option>
+                      </select>
+                      <div class="form-text">Opsional - Pilih fasilitas yang diperlukan</div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Agenda Rapat Tahunan</label>
+                    <textarea class="form-control" name="agenda_rapat" rows="3"
+                      placeholder="Jelaskan agenda dan materi rapat tahunan..."></textarea>
+                    <div class="form-text">Opsional - Deskripsi agenda rapat</div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Daftar Rapat Tahunan</button>
+                </form>
+              </div>
+
+              <!-- ===== LAYANAN INFORMASI - HALAMAN INFO ===== -->
+
+              <!-- Kesehatan Koperasi Simpan Pinjam Info -->
+              <div id="kesehatan-koperasi" class="content-section">
+                <h2><i class="fas fa-heartbeat me-2"></i>Informasi Kesehatan Koperasi Simpan Pinjam</h2>
+
+                <div class="info-section">
+                  <h4>Monitoring Kesehatan Koperasi Simpan Pinjam</h4>
+                  <p>Sistem penilaian kesehatan koperasi simpan pinjam untuk memastikan kelayakan operasional dan
+                    perlindungan anggota.</p>
+
+                  <h5>Aspek Penilaian Kesehatan:</h5>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <ul>
+                        <li><strong>Permodalan</strong> - Kecukupan modal dan kemampuan menyerap risiko</li>
+                        <li><strong>Kualitas Aset</strong> - Kualitas pembiayaan dan investasi</li>
+                        <li><strong>Manajemen</strong> - Kualitas pengelolaan dan governance</li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6">
+                      <ul>
+                        <li><strong>Rentabilitas</strong> - Kemampuan menghasilkan laba</li>
+                        <li><strong>Likuiditas</strong> - Kemampuan memenuhi kewajiban jangka pendek</li>
+                        <li><strong>Kemandirian</strong> - Tingkat kemandirian dan pertumbuhan</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <h5 class="mt-4">Kategori Kesehatan Koperasi:</h5>
+                  <div class="table-responsive mt-3">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Kategori</th>
+                          <th>Skor</th>
+                          <th>Keterangan</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Sangat Sehat</td>
+                          <td>81 - 100</td>
+                          <td>Koperasi berkinerja sangat baik</td>
+                        </tr>
+                        <tr>
+                          <td>Sehat</td>
+                          <td>66 - 80</td>
+                          <td>Koperasi berkinerja baik</td>
+                        </tr>
+                        <tr>
+                          <td>Cukup Sehat</td>
+                          <td>51 - 65</td>
+                          <td>Koperasi berkinerja cukup</td>
+                        </tr>
+                        <tr>
+                          <td>Kurang Sehat</td>
+                          <td>0 - 50</td>
+                          <td>Koperasi membutuhkan pembinaan</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div class="alert alert-info mt-4">
+                    <strong>Konsultasi:</strong> Untuk pemeriksaan kesehatan koperasi, hubungi:
+                    <a href="mailto:kesehatan.koperasi@disperindagkop.go.id">kesehatan.koperasi@disperindagkop.go.id</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Koperasi Merah Putih Info -->
+              <div id="koperasi-merah-putih" class="content-section">
+                <h2><i class="fas fa-flag me-2"></i>Informasi Koperasi Merah Putih</h2>
+
+                <div class="info-section">
+                  <h4>Program Koperasi Merah Putih</h4>
+                  <p>Program nasional untuk memperkuat peran koperasi dalam perekonomian Indonesia dan meningkatkan
+                    kesejahteraan anggota.</p>
+
+                  <h5>Tujuan Program:</h5>
+                  <ul>
+                    <li>Meningkatkan kapasitas dan akses permodalan koperasi</li>
+                    <li>Memperkuat tata kelola koperasi yang sehat dan transparan</li>
+                    <li>Meningkatkan daya saing koperasi di era digital</li>
+                    <li>Memperluas jaringan pemasaran produk koperasi</li>
+                    <li>Meningkatkan kesejahteraan anggota koperasi</li>
+                  </ul>
+
+                  <h5 class="mt-4">Fasilitas yang Disediakan:</h5>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <ul>
+                        <li>Bantuan permodalan dan pembiayaan</li>
+                        <li>Pelatihan manajemen koperasi</li>
+                        <li>Pendampingan teknis dan konsultasi</li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6">
+                      <ul>
+                        <li>Akses pasar dan pemasaran digital</li>
+                        <li>Teknologi informasi untuk koperasi</li>
+                        <li>Jaringan kemitraan usaha</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <h5 class="mt-4">Syarat Peserta Program:</h5>
+                  <ul>
+                    <li>Koperasi aktif dan memiliki badan hukum</li>
+                    <li>Memiliki minimal 20 anggota</li>
+                    <li>Memiliki pengurus yang aktif</li>
+                    <li>Melaksanakan RAT secara berkala</li>
+                    <li>Memiliki usaha yang produktif</li>
+                  </ul>
+
+                  <div class="alert alert-success mt-4">
+                    <strong>Pendaftaran:</strong> Program Koperasi Merah Putih dibuka setiap tahun.
+                    <a href="#" class="fw-bold">Lihat Jadwal Pendaftaran</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Penyuluhan UMKM Info -->
+              <div id="penyuluhan-umkm" class="content-section">
+                <h2><i class="fas fa-chalkboard-teacher me-2"></i>Informasi Penyuluhan UMKM</h2>
+
+                <div class="info-section">
+                  <h4>Program Penyuluhan dan Pelatihan UMKM</h4>
+                  <p>Berbagai program penyuluhan untuk meningkatkan kapasitas dan kompetensi pelaku Usaha Mikro, Kecil
+                    dan Menengah.</p>
+
+                  <h5>Jadwal Penyuluhan Bulan Ini:</h5>
+                  <div class="table-responsive mt-3">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Tanggal</th>
+                          <th>Materi</th>
+                          <th>Lokasi</th>
+                          <th>Pendaftaran</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>15 Jan 2025</td>
+                          <td>Digital Marketing untuk UMKM</td>
+                          <td>Aula DISPERINDAGKOP</td>
+                          <td><span class="badge bg-success">Tersedia</span></td>
+                        </tr>
+                        <tr>
+                          <td>22 Jan 2025</td>
+                          <td>Manajemen Keuangan Sederhana</td>
+                          <td>Pusat Pelatihan UMKM</td>
+                          <td><span class="badge bg-warning">Terbatas</span></td>
+                        </tr>
+                        <tr>
+                          <td>29 Jan 2025</td>
+                          <td>Packaging dan Branding Produk</td>
+                          <td>Aula DISPERINDAGKOP</td>
+                          <td><span class="badge bg-success">Tersedia</span></td>
+                        </tr>
+                        <tr>
+                          <td>5 Feb 2025</td>
+                          <td>Akses Perbankan dan Pembiayaan</td>
+                          <td>Pusat Pelatihan UMKM</td>
+                          <td><span class="badge bg-success">Tersedia</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <h5 class="mt-4">Materi Penyuluhan:</h5>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <ul>
+                        <li>Manajemen Usaha dan Pemasaran</li>
+                        <li>Pengelolaan Keuangan UMKM</li>
+                        <li>Teknologi dan Digitalisasi</li>
+                        <li>Kewirausahaan dan Inovasi</li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6">
+                      <ul>
+                        <li>Perizinan dan Legalitas Usaha</li>
+                        <li>Export dan Pasar Internasional</li>
+                        <li>Quality Control dan Standardisasi</li>
+                        <li>Networking dan Kemitraan</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <h5 class="mt-4">Pendaftaran Penyuluhan:</h5>
+                  <ol>
+                    <li>Pilih jadwal penyuluhan yang tersedia</li>
+                    <li>Isi formulir pendaftaran online</li>
+                    <li>Tunggu konfirmasi via email/SMS</li>
+                    <li>Hadir di lokasi sesuai jadwal</li>
+                  </ol>
+
+                  <div class="alert alert-info mt-4">
+                    <strong>Informasi:</strong> Untuk pertanyaan lebih lanjut, hubungi:
+                    <a href="mailto:penyuluhan.umkm@disperindagkop.go.id">penyuluhan.umkm@disperindagkop.go.id</a>
+                    | Telp: (0645) 45844
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER SECTION ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="../img/logo.png" alt="Logo Disperindagkop" class="footer-logo">
+        <div class="footer-info">
+          <h3>Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</h3>
+          <p>JL. H.Meunasah No. 1b Gp.Uteunkot Kec.Muara Dua<br>
+            No.Telp / Fax : (0645) 45844 Kota Lhokseumawe 24352<br>
+            <a href="mailto:disperindagkop@lhokseumawekota.go.id">disperindagkop@lhokseumawekota.go.id</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h2>#MulaiDariUsahaKecil</h2>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+          <li><a href="#">Peta Situs</a></li>
+          <li><a href="#">F.A.Q</a></li>
+          <li><a href="#">Lapor!</a></li>
+          <li><a href="#">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM) Kota Lhokseumawe. All Rights
+        Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/pelayanan.js"></script>
+</body>
+
+</html>

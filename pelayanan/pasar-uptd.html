@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pasar UPTD | Disperindagkop Kota Lhokseumawe</title>
+
+  <!-- ===== GOOGLE FONTS ===== -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="pelayanan.css">
+</head>
+
+<body class="pasar-uptd-page">
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar text-white d-flex align-items-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>DISPERINDAGKOP | Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</span>
+      <div>
+        <a href="mailto:disperindagkop@lhokseumawekota.go.id" class="text-white me-3">
+          <i class="fa-solid fa-envelope me-1"></i> disperindagkop@lhokseumawekota.go.id</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../img/logo.png" alt="Logo" height="56">
+        <div class="brand-text ms-2">
+          <div class="brand-name">DISPERINDAGKOP</div>
+          <div class="brand-fullname">Dinas Perdagangan Perindustrian Koperasi</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Beranda</a></li>
+
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Profil</a>
+            <ul class="dropdown-menu">
+              <li><a href="../profil/profil-visimisi.html">Visi dan Misi</a></li>
+              <li><a href="../profil/profil-tentangkami.html">Tentang Kami</a></li>
+              <li><a href="../profil/profil-struktur.html">Struktur Organisasi</a></li>
+              <li><a href="../profil/profil-tupoksi.html">Tupoksi</a></li>
+            </ul>
+          </li>
+
+          <!-- DROPDOWN PELAYANAN YANG BARU -->
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Pelayanan</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="perindustrian.html">Perindustrian</a></li>
+              <li><a class="dropdown-item" href="perdagangan.html">Perdagangan</a></li>
+              <li><a class="dropdown-item" href="koperasi-ukm.html">Koperasi & UKM</a></li>
+              <li><a class="dropdown-item" href="metrologi-uptd.html">Metrologi UPTD</a></li>
+              <li><a class="dropdown-item" href="pasar-uptd.html">Pasar UPTD</a></li>
+            </ul>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="../pengumuman.html#pengumuman">Pengumuman</a></li>
+          <li class="nav-item"><a class="nav-link" href="../berita.html#berita">Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="../kontak.php">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header Halaman -->
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title">Pelayanan</h1>
+      <p class="page-subtitle">Layanan pengelolaan dan retribusi pasar tradisional di Kota Lhokseumawe</p>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <section class="pasar-uptd">
+    <div class="container">
+      <div class="content-wrapper">
+        <div class="row">
+          <!-- ===== SIDEBAR ===== -->
+          <div class="col-lg-3 sidebar">
+            <div class="sidebar-sticky">
+              <h5 class="sidebar-title">LAYANAN PASAR UPTD</h5>
+
+              <div class="sidebar-content">
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN ONLINE</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#retribusi-pasar" class="sidebar-link">
+                        <i class="fas fa-money-bill-wave me-2"></i>
+                        <span class="menu-text">Retribusi Pasar</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#pemetaan-pasar" class="sidebar-link">
+                        <i class="fas fa-map-marked-alt me-2"></i>
+                        <span class="menu-text">Pemetaan Pasar</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="sidebar-divider"></div>
+
+                <div class="sidebar-section">
+                  <h6 class="sidebar-subtitle">LAYANAN INFORMASI</h6>
+                  <ul class="sidebar-menu">
+                    <li>
+                      <a href="#penyuluhan-retribusi" class="sidebar-link">
+                        <i class="fas fa-bullhorn me-2"></i>
+                        <span class="menu-text">Penyuluhan Sosialisasi Retribusi</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#data-pemetaan" class="sidebar-link">
+                        <i class="fas fa-database me-2"></i>
+                        <span class="menu-text">Data Pemetaan Pasar</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== MAIN CONTENT AREA ===== -->
+          <div class="col-lg-9 main-content">
+            <div class="content-card">
+              <!-- Default Content -->
+              <div id="default-content" class="content-section active">
+                <div class="welcome-simple text-center">
+                  <div class="welcome-icon-simple">
+                    <i class="fas fa-store"></i>
+                  </div>
+                  <h2>Layanan Pasar UPTD</h2>
+                  <p class="lead">Selamat datang di layanan pengelolaan pasar tradisional UPTD Pasar</p>
+                  <div class="welcome-hint">
+                    <i class="fas fa-arrow-left me-2"></i>
+                    <small class="text-muted">Pilih menu di sebelah kiri untuk memulai</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== LAYANAN ONLINE - FORM ===== -->
+
+              <!-- Retribusi Pasar Form -->
+              <div id="retribusi-pasar" class="content-section">
+                <h2><i class="fas fa-money-bill-wave me-2"></i>Form Retribusi Pasar</h2>
+                <p class="lead">Pembayaran dan informasi retribusi pelayanan pasar tradisional</p>
+                <form class="mt-4 needs-validation" data-form-type="Retribusi Pasar" novalidate>
+                  <input type="hidden" name="form_type" value="Retribusi Pasar">
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Pedagang <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_pedagang" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Pasar <span class="text-danger">*</span></label>
+                      <select class="form-select" name="nama_pasar" required>
+                        <option value="">Pilih Pasar</option>
+                        <option>Pasar Impres Lhokseumawe</option>
+                        <option>Pasar Sentral Lhokseumawe</option>
+                        <option>Pasar Muara Dua</option>
+                        <option>Pasar Blang Pase</option>
+                        <option>Pasar Bintang Hu</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Nomor Kios/Los <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" name="nomor_kios" placeholder="Contoh: A-15 atau Los 23"
+                      required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Jenis Usaha <span class="text-danger">*</span></label>
+                    <select class="form-select" name="jenis_usaha" required>
+                      <option value="">Pilih Jenis Usaha</option>
+                      <option>Sayur dan Buah</option>
+                      <option>Daging dan Ikan</option>
+                      <option>Bahan Pokok</option>
+                      <option>Pakaian dan Tekstil</option>
+                      <option>Elektronik</option>
+                      <option>Jasa</option>
+                    </select>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Periode Retribusi <span class="text-danger">*</span></label>
+                      <select class="form-select" name="periode_retribusi" required>
+                        <option value="">Pilih Periode</option>
+                        <option>Harian</option>
+                        <option>Mingguan</option>
+                        <option>Bulanan</option>
+                        <option>Tahunan</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Besaran Retribusi (Rp) <span class="text-danger">*</span></label>
+                      <input type="number" class="form-control" name="besaran_retribusi" placeholder="Contoh: 150000"
+                        min="0" required>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Metode Pembayaran <span class="text-danger">*</span></label>
+                    <select class="form-select" name="metode_pembayaran" required>
+                      <option value="">Pilih Metode</option>
+                      <option>Transfer Bank</option>
+                      <option>Virtual Account</option>
+                      <option>QRIS</option>
+                      <option>Tunai di Loket</option>
+                    </select>
+                  </div>
+
+                  <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" name="persetujuan" required>
+                    <label class="form-check-label">
+                      Saya menyatakan bahwa data yang diisi adalah benar dan akan membayar retribusi sesuai ketentuan
+                    </label>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Proses Pembayaran</button>
+                </form>
+              </div>
+
+              <!-- Pemetaan Pasar Form -->
+              <div id="pemetaan-pasar" class="content-section">
+                <h2><i class="fas fa-map-marked-alt me-2"></i>Form Permohonan Data Pemetaan Pasar</h2>
+                <p class="lead">Permohonan data ketersediaan kios/los dan denah pasar</p>
+                <form class="mt-4 needs-validation" data-form-type="Pemetaan Pasar" novalidate>
+                  <input type="hidden" name="form_type" value="Pemetaan Pasar">
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nama Pemohon <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nama_pemohon" 
+                        required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Jenis Identitas <span class="text-danger">*</span></label>
+                      <select class="form-select" name="jenis_identitas" required>
+                        <option value="">Pilih Identitas</option>
+                        <option>KTP</option>
+                        <option>SIM</option>
+                        <option>Passport</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Nomor Identitas <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" name="nomor_identitas"
+                        placeholder="Contoh: 1172034509870001" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Telepon <span class="text-danger">*</span></label>
+                      <input type="tel" class="form-control" name="telepon" placeholder="Contoh: 081234567890" required>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Pasar yang Diminati <span class="text-danger">*</span></label>
+                    <select class="form-select" name="pasar_diminati" required>
+                      <option value="">Pilih Pasar</option>
+                      <option>Pasar Impres Lhokseumawe</option>
+                      <option>Pasar Sentral Lhokseumawe</option>
+                      <option>Pasar Muara Dua</option>
+                      <option>Pasar Blang Pase</option>
+                      <option>Semua Pasar</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Jenis Usaha yang Direncanakan <span class="text-danger">*</span></label>
+                    <select class="form-select" name="jenis_usaha_direncanakan" required>
+                      <option value="">Pilih Jenis Usaha</option>
+                      <option>Sayur dan Buah</option>
+                      <option>Daging</option>
+                      <option>Ikan dan Hasil Laut</option>
+                      <option>Bahan Pokok</option>
+                      <option>Pakaian</option>
+                      <option>Elektronik</option>
+                      <option>Jasa</option>
+                    </select>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Luas Kios/Los yang Diinginkan (m²)</label>
+                      <input type="number" class="form-control" name="luas_kios_diinginkan" placeholder="Contoh: 9"
+                        min="1">
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">Budget Sewa per Bulan (Rp)</label>
+                      <input type="number" class="form-control" name="budget_sewa" placeholder="Contoh: 500000" min="0">
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Tujuan Permohonan Data <span class="text-danger">*</span></label>
+                    <textarea class="form-control" name="tujuan_permohonan" rows="3"
+                      placeholder="Contoh: Saya ingin membuka usaha sayur dan buah, perlu informasi ketersediaan kios di Pasar Impres Lhokseumawe..."
+                      required></textarea>
+                  </div>
+
+                  <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" name="persetujuan" required>
+                    <label class="form-check-label">
+                      Saya menyatakan bahwa data yang diisi adalah benar dan akan menggunakan data pemetaan sesuai
+                      peruntukan
+                    </label>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-lg">Ajukan Permohonan Data</button>
+                </form>
+              </div>
+
+              <!-- ===== LAYANAN INFORMASI - HALAMAN INFO ===== -->
+              <!-- Penyuluhan Retribusi Info -->
+              <div id="penyuluhan-retribusi" class="content-section">
+                <h2><i class="fas fa-bullhorn me-2"></i>Informasi Penyuluhan Sosialisasi Retribusi</h2>
+
+                <div class="info-section">
+                  <h4>Program Sosialisasi Retribusi Pasar</h4>
+                  <p>Kegiatan penyuluhan dan sosialisasi tentang sistem retribusi, ketentuan pembayaran, dan manfaat
+                    retribusi bagi pengembangan pasar.</p>
+
+                  <h5>Materi Sosialisasi:</h5>
+                  <ul>
+                    <li>Sistem dan mekanisme pembayaran retribusi</li>
+                    <li>Besaran tarif retribusi berdasarkan jenis usaha</li>
+                    <li>Manfaat retribusi bagi perbaikan sarana pasar</li>
+                    <li>Hak dan kewajiban pedagang</li>
+                    <li>Sanksi bagi pelanggaran ketentuan retribusi</li>
+                    <li>Cara pengaduan dan konsultasi</li>
+                  </ul>
+
+                  <h5 class="mt-4">Jadwal Sosialisasi Bulan Ini:</h5>
+                  <div class="table-responsive mt-3">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Tanggal</th>
+                          <th>Pasar</th>
+                          <th>Waktu</th>
+                          <th>Lokasi</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>10 Jan 2025</td>
+                          <td>Pasar Impres Lhokseumawe</td>
+                          <td>09.00 - 11.00</td>
+                          <td>Aula Pasar Impres</td>
+                          <td><span class="badge bg-success">Akan Datang</span></td>
+                        </tr>
+                        <tr>
+                          <td>15 Jan 2025</td>
+                          <td>Pasar Sentral Lhokseumawe</td>
+                          <td>10.00 - 12.00</td>
+                          <td>Ruang Pertemuan Sentral</td>
+                          <td><span class="badge bg-success">Akan Datang</span></td>
+                        </tr>
+                        <tr>
+                          <td>20 Jan 2025</td>
+                          <td>Pasar Muara Dua</td>
+                          <td>14.00 - 16.00</td>
+                          <td>Panggung Terbuka Pasar</td>
+                          <td><span class="badge bg-success">Akan Datang</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <h5 class="mt-4">Peserta Sosialisasi:</h5>
+                  <ul>
+                    <li>Seluruh pedagang tetap pasar</li>
+                    <li>Pedagang tidak tetap (kaki lima)</li>
+                    <li>Pengelola pasar</li>
+                    <li>Perwakilan asosiasi pedagang</li>
+                  </ul>
+
+                  <div class="alert alert-info mt-4">
+                    <strong>Pendaftaran:</strong> Tidak perlu pendaftaran, langsung hadir di lokasi sesuai jadwal.
+                    Informasi: <a
+                      href="mailto:sosialisasi.pasar@disperindagkop.go.id">sosialisasi.pasar@disperindagkop.go.id</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Data Pemetaan Pasar Info -->
+              <div id="data-pemetaan" class="content-section">
+                <h2><i class="fas fa-database me-2"></i>Data Pemetaan Pasar</h2>
+
+                <div class="info-section">
+                  <h4>Ketersediaan Kios/Los di Pasar Kota Lhokseumawe</h4>
+                  <p>Informasi terbaru tentang ketersediaan tempat usaha di pasar tradisional wilayah Kota Lhokseumawe.
+                  </p>
+
+                  <h5>Pasar Impres Lhokseumawe:</h5>
+                  <div class="table-responsive mt-3">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Blok/Area</th>
+                          <th>Jenis Usaha</th>
+                          <th>Total Kios</th>
+                          <th>Tersedia</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Blok A - Pasar Ikan</td>
+                          <td>Ikan dan Hasil Laut</td>
+                          <td>25 kios</td>
+                          <td>3 kios</td>
+                          <td><span class="badge bg-warning">Terbatas</span></td>
+                        </tr>
+                        <tr>
+                          <td>Blok B - Pasar Daging</td>
+                          <td>Daging Sapi/Ayam</td>
+                          <td>18 kios</td>
+                          <td>0 kios</td>
+                          <td><span class="badge bg-danger">Penuh</span></td>
+                        </tr>
+                        <tr>
+                          <td>Blok C - Sayur & Buah</td>
+                          <td>Sayuran & Buah-buahan</td>
+                          <td>35 kios</td>
+                          <td>5 kios</td>
+                          <td><span class="badge bg-success">Tersedia</span></td>
+                        </tr>
+                        <tr>
+                          <td>Blok D - Bahan Pokok</td>
+                          <td>Beras, Minyak, Gula</td>
+                          <td>22 kios</td>
+                          <td>2 kios</td>
+                          <td><span class="badge bg-warning">Terbatas</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <h5 class="mt-4">Pasar Sentral Lhokseumawe:</h5>
+                  <div class="table-responsive mt-3">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Lantai</th>
+                          <th>Jenis Usaha</th>
+                          <th>Total Los</th>
+                          <th>Tersedia</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Lantai 1</td>
+                          <td>Pakaian & Tekstil</td>
+                          <td>50 los</td>
+                          <td>8 los</td>
+                          <td><span class="badge bg-success">Tersedia</span></td>
+                        </tr>
+                        <tr>
+                          <td>Lantai 2</td>
+                          <td>Elektronik & HP</td>
+                          <td>30 los</td>
+                          <td>12 los</td>
+                          <td><span class="badge bg-success">Tersedia</span></td>
+                        </tr>
+                        <tr>
+                          <td>Lantai 2</td>
+                          <td>Alat Rumah Tangga</td>
+                          <td>25 los</td>
+                          <td>4 los</td>
+                          <td><span class="badge bg-success">Tersedia</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <h5 class="mt-4">Pasar Muara Dua:</h5>
+                  <div class="table-responsive mt-3">
+                    <table class="table table-bordered">
+                      <thead class="table-primary">
+                        <tr>
+                          <th>Area</th>
+                          <th>Jenis Usaha</th>
+                          <th>Total Kios</th>
+                          <th>Tersedia</th>
+                          <th>Keterangan</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Area Timur</td>
+                          <td>Sayur & Buah</td>
+                          <td>20 kios</td>
+                          <td>6 kios</td>
+                          <td>Renovasi selesai Jan 2025</td>
+                        </tr>
+                        <tr>
+                          <td>Area Barat</td>
+                          <td>Bahan Pokok</td>
+                          <td>15 kios</td>
+                          <td>1 kios</td>
+                          <td>-</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div class="alert alert-warning mt-4">
+                    <strong>Update Terakhir:</strong> 1 Januari 2025. Data dapat berubah setiap saat.
+                    <a href="#pemetaan-pasar" class="fw-bold">Ajukan Permohonan Data Terbaru</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER SECTION ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="../img/logo.png" alt="Logo Disperindagkop" class="footer-logo">
+        <div class="footer-info">
+          <h3>Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</h3>
+          <p>JL. H.Meunasah No. 1b Gp.Uteunkot Kec.Muara Dua<br>
+            No.Telp / Fax : (0645) 45844 Kota Lhokseumawe 24352<br>
+            <a href="mailto:disperindagkop@lhokseumawekota.go.id">disperindagkop@lhokseumawekota.go.id</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h2>#MulaiDariUsahaKecil</h2>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+          <li><a href="#">Peta Situs</a></li>
+          <li><a href="#">F.A.Q</a></li>
+          <li><a href="#">Lapor!</a></li>
+          <li><a href="#">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM) Kota Lhokseumawe. All Rights
+        Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/pelayanan.js"></script>
+</body>
+
+</html>

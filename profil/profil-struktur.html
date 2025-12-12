@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visi & Misi | Disperindagkop Kota Lhokseumawe</title>
+
+  <!-- ===== CSS GLOBAL ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="profil.css">
+</head>
+
+<body class="profil-page">
+  <!-- ===== TOP BAR ===== -->
+ <div class="top-bar text-white d-flex align-items-center">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span>DISPERINDAGKOP | Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</span>
+    <div>
+      <a href="mailto:disperindagkop@lhokseumawekota.go.id" class="text-white me-3">
+  <i class="fa-solid fa-envelope me-1"></i> disperindagkop@lhokseumawekota.go.id</a>
+    </div>
+  </div>
+</div>
+
+   <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../img/logo.png" alt="Logo" height="56">
+        <div class="brand-text ms-2">
+          <div class="brand-name">DISPERINDAGKOP</div>
+          <div class="brand-fullname">Dinas Perdagangan Perindustrian Koperasi</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Beranda</a></li>
+          
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Profil</a>
+            <ul class="dropdown-menu">
+              <li><a href="profil-visimisi.html">Visi dan Misi</a></li>
+              <li><a href="profil-tentangkami.html">Tentang Kami</a></li>
+              <li><a href="profil-struktur.html">Struktur Organisasi</a></li>
+              <li><a href="profil-tupoksi.html">Tupoksi</a></li>
+            </ul>
+          </li>
+
+          <!-- DROPDOWN PELAYANAN YANG BARU -->
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link">Pelayanan</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="../pelayanan/perindustrian.html">Perindustrian</a></li>
+            <li><a class="dropdown-item" href="../pelayanan/perdagangan.html">Perdagangan</a></li>
+            <li><a class="dropdown-item" href="../pelayanan/koperasi-ukm.html">Koperasi & UKM</a></li>
+            <li><a class="dropdown-item" href="../pelayanan/metrologi-uptd.html">Metrologi UPTD</a></li>
+            <li><a class="dropdown-item" href="../pelayanan/pasar-uptd.html">Pasar UPTD</a></li>
+          </ul>
+        </li>
+
+          
+          <li class="nav-item"><a class="nav-link" href="../pengumuman.html#pengumuman">Pengumuman</a></li>
+          <li class="nav-item"><a class="nav-link" href="../berita.html#berita">Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="../kontak.php">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ <!-- ===== KONTEN Struktur Organisasi ===== -->
+  <!-- Memakai section visi misi karena agar otomatis ukuran isi konten dan
+   side bar nya seperti di halaman visi misi-->
+<section class="visi-misi-simple">
+  <div class="container">
+    <div class="content-wrapper">
+      <!-- MAIN CONTENT -->
+      <div class="main-content">
+        <!-- HEADER -->
+        <div class="content-header">
+          <h1>Struktur Organisasi</h1>
+          <div class="post-meta">
+            <span class="author">Oleh Admin Dinas</span>
+            <span class="publish-date">Terakhir diperbarui: 20 November 2023</span>
+          </div>
+        </div>
+       
+        <!-- GAMBAR STRUKTUR ORGANISASI -->
+          <div class="struktur-image-container">
+            <div class="image-wrapper">
+              <img src="../img/struktur_organisasi.jpg" 
+                   alt="Struktur Organisasi Disperindagkop Kota Lhokseumawe" 
+                   class="struktur-image">
+              <div class="image-loading" id="loading-message" style="display: none;">
+                <p class="loading-text">Gambar struktur organisasi sedang dimuat...</p>
+              </div>
+            </div>
+            <div class="image-caption">
+              <p><strong>Gambar:</strong> Struktur Organisasi Dinas Perdagangan, Perindustrian dan Koperasi Kota Lhokseumawe</p>
+            </div>
+          </div>
+       
+        <!-- BAGIKAN -->
+        <div class="bagikan-section">
+        <h3>Bagikan</h3>
+        <div class="bagikan-buttons">
+            <a href="#" class="bagikan-btn facebook" title="Bagikan ke Facebook">
+            <i class="fab fa-facebook-f"></i>
+            <span>Facebook</span>
+            </a>
+            <a href="#" class="bagikan-btn twitter" title="Bagikan ke Twitter">
+            <i class="fab fa-twitter"></i>
+            <span>Twitter</span>
+            </a>
+            <a href="#" class="bagikan-btn whatsapp" title="Bagikan ke WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+            </a>
+            <a href="#" class="bagikan-btn linkedin" title="Bagikan ke LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+            <span>LinkedIn</span>
+            </a>
+            <a href="#" class="bagikan-btn email" title="Bagikan via Email">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+            </a>
+        </div>
+        </div>
+        </div>
+
+      <!-- SIDEBAR -->
+    <div class="sidebar">
+  <!-- JAM LAYANAN WIDGET (Pindah ke tengah) -->
+  <div class="sidebar-widget jam-layanan-widget">
+    <div class="widget-header">
+      <i class="fas fa-clock"></i>
+      <h3>Jam Layanan</h3>
+    </div>
+    <div class="widget-content">
+      <div class="jam-item">
+        <div class="hari">Senin - Kamis</div>
+        <div class="waktu">08:00 - 16:00 WIB</div>
+      </div>
+      <div class="jam-item">
+        <div class="hari">Jumat</div>
+        <div class="waktu">08:00 - 11:00 WIB</div>
+      </div>
+      <div class="jam-item">
+        <div class="hari">Sabtu - Minggu</div>
+        <div class="waktu">Libur</div>
+      </div>
+      <div class="jam-catatan">
+        <i class="fas fa-info-circle"></i>
+        <span>Layanan online 24 jam</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DOWNLOAD WIDGET (Pindah ke bawah) -->
+  <div class="sidebar-widget download-widget">
+    <div class="widget-header">
+        <i class="fas fa-download"></i>
+        <h3>Download</h3>
+    </div>
+    <div class="widget-content">
+        <!-- File 1: Profil Dinas -->
+        <a href="../download/profil-dinas.pdf" 
+           class="download-item" 
+           download="Profil-Dinas-DISPERINDAGKOP.pdf"
+           target="_blank">
+            <div class="download-icon">
+                <i class="fas fa-sitemap"></i>
+            </div>
+            <div class="download-info">
+                <span class="download-title">Profil Dinas (PDF)</span>
+                <span class="download-size">PDF</span>
+            </div>
+            <i class="fas fa-chevron-right download-arrow"></i>
+        </a> 
+
+        <!-- File 2: Struktur Organisasi -->
+        <a href="../download/struktur_organisasi.pdf" 
+           class="download-item" 
+           download="Struktur-Organisasi-DISPERINDAGKOP.pdf"
+           target="_blank">
+            <div class="download-icon">
+                <i class="fas fa-sitemap"></i>
+            </div>
+            <div class="download-info">
+                <span class="download-title">Struktur Organisasi</span>
+                <span class="download-size">PDF</span>
+            </div>
+            <i class="fas fa-chevron-right download-arrow"></i>
+        </a> 
+    </div>
+  </div>
+</div>
+ </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="../img/logo.png" alt="Logo Disperindagkop" class="footer-logo">
+        <div class="footer-info">
+          <h3>DINAS PERDAGANGAN, PERINDUSTRIAN DAN KOPERASI</h3>
+          <p>Jl. Merdeka No. 10, Kota Lhokseumawe, Aceh<br>
+            Telp: (0645) 123456<br>
+            <a href="mailto:disperindagkop@lhokseumawekota.go.id">disperindagkop@lhokseumawekota.go.id</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h2>#MulaiDariUsahaKecil</h2>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+          <li><a href="#">Peta Situs</a></li>
+          <li><a href="#">F.A.Q</a></li>
+          <li><a href="#">Lapor!</a></li>
+          <li><a href="#">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Dinas Perdagangan, Perindustrian, dan Koperasi Kota Lhokseumawe. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

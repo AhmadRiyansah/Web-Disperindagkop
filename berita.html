@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berita | Disperindagkop Kota Lhokseumawe</title>
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/berita.css">
+</head>
+
+<body class="berita-page">
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar text-white d-flex align-items-center">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span>DISPERINDAGKOP | Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</span>
+    <div>
+      <a href="mailto:disperindagkop@lhokseumawekota.go.id" class="text-white me-3">
+  <i class="fa-solid fa-envelope me-1"></i> disperindagkop@lhokseumawekota.go.id</a>
+    </div>
+  </div>
+</div>
+
+   <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="img/logo.png" alt="Logo" height="56">
+      <div class="brand-text ms-2">
+        <div class="brand-name">DISPERINDAGKOP</div>
+        <div class="brand-fullname">Dinas Perindustrian, Perdagangan, Koperasi, dan Usaha Kecil Menengah (UKM)</div>
+      </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+        
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link">Profil</a>
+          <ul class="dropdown-menu">
+            <li><a href="profil/profil-visimisi.html">Visi dan Misi</a></li>
+            <li><a href="profil/profil-tentangkami.html">Tentang Kami</a></li>
+            <li><a href="profil/profil-struktur.html">Struktur Organisasi</a></li>
+            <li><a href="profil/profil-tupoksi.html">Tupoksi</a></li>
+          </ul>
+        </li>
+
+        <!-- DROPDOWN PELAYANAN YANG BARU -->
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link">Pelayanan</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="pelayanan/perindustrian.html">Perindustrian</a></li>
+            <li><a class="dropdown-item" href="pelayanan/perdagangan.html">Perdagangan</a></li>
+            <li><a class="dropdown-item" href="pelayanan/koperasi-ukm.html">Koperasi & UKM</a></li>
+            <li><a class="dropdown-item" href="pelayanan/metrologi-uptd.html">Metrologi UPTD</a></li>
+            <li><a class="dropdown-item" href="pelayanan/pasar-uptd.html">Pasar UPTD</a></li>
+          </ul>
+        </li>
+        
+        <li class="nav-item"><a class="nav-link" href="pengumuman.html">Pengumuman</a></li>
+        <li class="nav-item"><a class="nav-link active" href="berita.html">Berita</a></li>
+        <li class="nav-item"><a class="nav-link" href="kontak.php">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Header Halaman -->
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title">Berita</h1>
+      <p class="page-subtitle">Informasi dan perkembangan terbaru seputar perdagangan, perindustrian, dan koperasi di Kota Lhokseumawe</p>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="main-content">
+    <div class="container">
+      <div class="content-wrapper">
+        <!-- Konten Utama -->
+        <div class="content-main">
+          <!-- Quick Filter Bidang -->
+          <div class="bidang-quick-filter">
+            <button class="bidang-filter-btn active" data-bidang="semua">Semua Bidang</button>
+            <button class="bidang-filter-btn" data-bidang="perindustrian">Perindustrian</button>
+            <button class="bidang-filter-btn" data-bidang="perdagangan">Perdagangan</button>
+            <button class="bidang-filter-btn" data-bidang="koperasi">Koperasi</button>
+            <button class="bidang-filter-btn" data-bidang="ukm">UKM</button>
+          </div>
+
+          <!-- Filter Section - YANG PERLU DIPERBAIKI -->
+<section class="filter-section">
+  <div class="filter-group">
+    <select class="filter-select" id="bidangFilter">
+      <option value="semua">Semua Bidang</option>
+      <option value="perindustrian">Perindustrian</option>
+      <option value="perdagangan">Perdagangan</option>
+      <option value="koperasi">Koperasi</option>
+      <option value="ukm">UKM</option>
+    </select>
+    
+    <select class="filter-select" id="kategoriFilter">
+      <option value="semua">Semua Kategori</option>
+      <option value="berita-utama">Berita Utama</option>
+      <option value="kegiatan">Kegiatan</option>
+      <option value="prestasi">Prestasi</option>
+      <option value="informasi">Informasi</option>
+      <option value="lainnya">Lainnya</option>
+    </select>
+    
+    <select class="filter-select" id="tahunFilter">
+      <option value="semua">Semua Tahun</option>
+      <option value="2025">2025</option>
+      <option value="2024">2024</option>
+      <option value="2023">2023</option>
+    </select>
+    
+    <div class="search-box  ">
+      <input type="text" class="search-input" id="searchInput" placeholder="Cari berita...">
+      <button class="search-btn" id="searchButton">
+        <i class="fas fa-search"></i>
+      </button>
+    </div>
+
+    <!-- TAMBAHKAN TOMBOL RESET FILTER -->
+    <button class="reset-filter-btn" id="resetFilter">
+      <i class="fas fa-redo"></i>
+      Reset Filter
+    </button>
+  </div>
+</section>
+
+         <!-- Berita Featured -->
+<section class="featured-berita">
+    <!-- Featured 1 -->
+    <div class="featured-card">
+        <div class="featured-image">
+            <img src="img/galeri1.jpeg" alt="Peluncuran Program Bantuan UMKM 2025">
+            <div class="featured-badge">Featured</div>
+        </div>
+        <div class="featured-content">
+            <span class="berita-category category-utama">Berita Utama</span>
+            <h2 class="featured-title">Peluncuran Program Bantuan UMKM 2025</h2>
+            <p class="featured-excerpt">Disperindagkop Kota Lhokseumawe meluncurkan program bantuan modal usaha bagi UMKM dengan total anggaran Rp 5 miliar. Program ini ditujukan untuk mendukung pengusaha kecil dan menengah dalam mengembangkan bisnis mereka.</p>
+            <div class="featured-meta">
+                <span class="berita-date">
+                    <i class="far fa-calendar"></i>
+                    20 Maret 2025
+                </span>
+                <span class="berita-author">
+                    <i class="far fa-user"></i>
+                    Admin Disperindagkop
+                </span>
+                <span class="berita-views">
+                    <i class="far fa-eye"></i>
+                    1.5k dilihat
+                </span>
+            </div>
+            <a href="#" class="read-more featured-read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Featured 2 -->
+    <div class="featured-card">
+        <div class="featured-image">
+            <img src="img/galeri2.jpeg" alt="Sertifikasi Halal Gratis untuk Pelaku Usaha">
+            <div class="featured-badge">Featured</div>
+        </div>
+        <div class="featured-content">
+            <span class="berita-category category-kegiatan">Kegiatan</span>
+            <h2 class="featured-title">Sertifikasi Halal Gratis untuk 500 Pelaku Usaha</h2>
+            <p class="featured-excerpt">Disperindagkop bekerja sama dengan BPJPH memberikan sertifikasi halal gratis bagi 500 pelaku usaha UMKM di Kota Lhokseumawe. Pendaftaran dibuka mulai 1 April 2025.</p>
+            <div class="featured-meta">
+                <span class="berita-date">
+                    <i class="far fa-calendar"></i>
+                    18 Maret 2025
+                </span>
+                <span class="berita-author">
+                    <i class="far fa-user"></i>
+                    Tim Halal Disperindagkop
+                </span>
+                <span class="berita-views">
+                    <i class="far fa-eye"></i>
+                    1.2k dilihat
+                </span>
+            </div>
+            <a href="#" class="read-more featured-read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Featured 3 -->
+    <div class="featured-card">
+        <div class="featured-image">
+            <img src="img/galeri3.jpeg" alt="Pameran Industri Kreatif">
+            <div class="featured-badge">Featured</div>
+        </div>
+        <div class="featured-content">
+            <span class="berita-category category-prestasi">Prestasi</span>
+            <h2 class="featured-title">Pameran Industri Kreatif Raup Rp 2,3 Miliar</h2>
+            <p class="featured-excerpt">Pameran industri kreatif yang diselenggarakan Disperindagkop berhasil meraup transaksi senilai Rp 2,3 miliar. Event ini diikuti oleh 150 pelaku industri kreatif lokal.</p>
+            <div class="featured-meta">
+                <span class="berita-date">
+                    <i class="far fa-calendar"></i>
+                    15 Maret 2025
+                </span>
+                <span class="berita-author">
+                    <i class="far fa-user"></i>
+                    Tim Event Disperindagkop
+                </span>
+                <span class="berita-views">
+                    <i class="far fa-eye"></i>
+                    892 dilihat
+                </span>
+            </div>
+            <a href="#" class="read-more featured-read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Featured 4 -->
+    <div class="featured-card">
+        <div class="featured-image">
+            <img src="img/galeri4.jpeg" alt="Koperasi Berprestasi">
+            <div class="featured-badge">Featured</div>
+        </div>
+        <div class="featured-content">
+            <span class="berita-category category-prestasi">Prestasi</span>
+            <h2 class="featured-title">Koperasi "Sejahtera" Raih Penghargaan Nasional</h2>
+            <p class="featured-excerpt">Koperasi "Sejahtera" dari Kota Lhokseumawe meraih penghargaan sebagai Koperasi Terbaik Tingkat Nasional 2025. Prestasi ini membuktikan kualitas koperasi di kota kita.</p>
+            <div class="featured-meta">
+                <span class="berita-date">
+                    <i class="far fa-calendar"></i>
+                    12 Maret 2025
+                </span>
+                <span class="berita-author">
+                    <i class="far fa-user"></i>
+                    Bidang Koperasi
+                </span>
+                <span class="berita-views">
+                    <i class="far fa-eye"></i>
+                    756 dilihat
+                </span>
+            </div>
+            <a href="#" class="read-more featured-read-more">
+                Baca Selengkapnya
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+          <!-- Pagination -->
+          <div class="pagination-container">
+            <ul class="pagination">
+              
+            </ul>
+          </div>
+        </div>
+
+       <!-- Sidebar -->
+<aside class="sidebar">
+  <!-- Widget Agenda -->
+  <div class="sidebar-widget">
+    <h3 class="widget-title">Agenda Mendatang</h3>
+    <ul class="agenda-list">
+      <li>
+        <div class="agenda-date">
+          <span class="agenda-day">25</span>
+          <span class="agenda-month">MAR</span>
+        </div>
+        <div class="agenda-content">
+          <a href="#" class="agenda-title">Bimbingan Teknis UMKM</a>
+          <span class="agenda-location">
+            <i class="fas fa-map-marker-alt"></i>
+            Aula Disperindagkop
+          </span>
+        </div>
+      </li>
+      <li>
+        <div class="agenda-date">
+          <span class="agenda-day">02</span>
+          <span class="agenda-month">APR</span>
+        </div>
+        <div class="agenda-content">
+          <a href="#" class="agenda-title">Pameran Industri Kreatif</a>
+          <span class="agenda-location">
+            <i class="fas fa-map-marker-alt"></i>
+            Mall Pelayanan Publik
+          </span>
+        </div>
+      </li>
+      <li>
+        <div class="agenda-date">
+          <span class="agenda-day">15</span>
+          <span class="agenda-month">APR</span>
+        </div>
+        <div class="agenda-content">
+          <a href="#" class="agenda-title">Sosialisasi Sertifikasi Halal</a>
+          <span class="agenda-location">
+            <i class="fas fa-map-marker-alt"></i>
+            Gedung Serba Guna
+          </span>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Widget Media Sosial -->
+  <div class="sidebar-widget">
+    <h3 class="widget-title">Ikuti Kami</h3>
+    <div class="social-links">
+      <a href="#" class="social-link facebook">
+        <i class="fab fa-facebook-f"></i>
+        <span>Facebook</span>
+      </a>
+      <a href="#" class="social-link instagram">
+        <i class="fab fa-instagram"></i>
+        <span>Instagram</span>
+      </a>
+      <a href="#" class="social-link twitter">
+        <i class="fab fa-twitter"></i>
+        <span>Twitter</span>
+      </a>
+      <a href="#" class="social-link youtube">
+        <i class="fab fa-youtube"></i>
+        <span>YouTube</span>
+      </a>
+    </div>
+  </div>
+</aside>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="img/logo.png" alt="Logo Disperindagkop" class="footer-logo">
+        <div class="footer-info">
+          <h3>DINAS PERDAGANGAN, PERINDUSTRIAN DAN KOPERASI</h3>
+          <p>Jl. Merdeka No. 10, Kota Lhokseumawe, Aceh<br>
+            Telp: (0645) 123456<br>
+            <a href="mailto:disperindagkop@lhokseumawekota.go.id">disperindagkop@lhokseumawekota.go.id</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h2>#MulaiDariUsahaKecil</h2>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+          <li><a href="#">Peta Situs</a></li>
+          <li><a href="#">F.A.Q</a></li>
+          <li><a href="#">Lapor!</a></li>
+          <li><a href="profil/profil-tentangkami.html">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Dinas Perdagangan, Perindustrian, dan Koperasi Kota Lhokseumawe. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script src="js/berita.js"></script>
+</body>
+</html>
